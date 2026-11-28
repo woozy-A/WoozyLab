@@ -43,8 +43,10 @@ for (const [route, doc] of Object.entries(docs)) {
   if (!doc.standalonePolicyFor) continue;
   const role = 'privacy';
   const name = doc.standalonePolicyFor;
-  add(route, {role, title: doc.title, description: doc.title, hasAlternate: false,
-    content: documentPage({name}, doc, role, 'ko')});
+  const props = {role, title: doc.title, description: doc.title, hasAlternate: false,
+    canonicalRoute: route, content: documentPage({name}, doc, role, 'ko')};
+  add(route, props);
+  for (const previous of doc.previousRoutes ?? []) add(previous, props);
 }
 let stale = 0;
 for (const [file,html] of pages) {

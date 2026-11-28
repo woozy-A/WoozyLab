@@ -22,7 +22,7 @@ export function hasEnglishPages(app) {
   return app.slug === 'keypic' || Boolean(app.english);
 }
 
-export function layout({route, locale = 'ko', title, description, content, site, app, role = '', cssVersion, hasAlternate = !app || hasEnglishPages(app)}) {
+export function layout({route, canonicalRoute = route, locale = 'ko', title, description, content, site, app, role = '', cssVersion, hasAlternate = !app || hasEnglishPages(app)}) {
   const english = locale === 'en';
   const base = english ? 'en/' : '';
   const url = target => escapeHTML(relativeURL(route, target));
@@ -40,7 +40,7 @@ export function layout({route, locale = 'ko', title, description, content, site,
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>${escapeHTML(title)}</title>
   <meta name="description" content="${escapeHTML(description)}">
-  <link rel="canonical" href="https://woozy-a.github.io/WoozyLab/${route}">
+  <link rel="canonical" href="https://woozy-a.github.io/WoozyLab/${canonicalRoute}">
   ${hasAlternate ? `<link rel="alternate" hreflang="${locale}" href="${url(route)}"><link rel="alternate" hreflang="${english ? 'ko' : 'en'}" href="${url(alternate)}">` : ''}
   <link rel="stylesheet" href="${url('assets/css/site.css')}?v=${cssVersion}">
   <link rel="stylesheet" href="${url('assets/css/themes.css')}?v=${cssVersion}">

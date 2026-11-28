@@ -140,10 +140,10 @@
     "sourceMarkdownSHA256": "aa18778790847bb52489ce028f8b263cfd5befc525fb98cb52735ebdb103a74a"
   },
   {
-    "route": "skeuniz/privacy/",
-    "source": "Skeuniz iOS bundled policy",
-    "sourceFile": "content/sources/skeuniz/2026-11-28/privacy.txt",
-    "sourceSHA256": "bc1eb73a2e357c934d40a3cb75e06194092c2b3fbdae873fc6fc7667874b75e1",
-    "bodySHA256": "5fa6dd60a14560b374c7f955c5f2c172fbce2f69991b72c744f73c214c94bc53"
+    "route": "sneakerneeds/privacy/",
+    "source": "SneakerNeeds iOS bundled policy",
+    "sourceFile": "content/sources/sneakerneeds/2026-11-28/privacy.txt",
+    "sourceSHA256": "3778bdc496734dbcb5122deeb46038413c5082b2bd372bb21764b4c3d02362fc",
+    "bodySHA256": "f82f7ac570e7ea70155be89ab14708c4138c0869586c81e641644fdfc8d0f537"
   }
 ]
