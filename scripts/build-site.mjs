@@ -2,7 +2,7 @@ import { readFile, readdir, mkdir, writeFile } from 'node:fs/promises';
 import path from 'node:path';
 import { fileURLToPath } from 'node:url';
 import { createHash } from 'node:crypto';
-import { layout, hasEnglishPages } from './lib/layout.mjs';
+import { layout, hasEnglishPages, relativeURL, escapeHTML } from './lib/layout.mjs';
 import { homePage, hubPage, productPage, documentPage } from './lib/pages.mjs';
 
 const root = path.resolve(path.dirname(fileURLToPath(import.meta.url)), '..');
@@ -15,12 +15,17 @@ const css = await Promise.all(['site.css','themes.css'].map(f=>readFile(path.joi
 const cssVersion = createHash('sha256').update(Buffer.concat(css)).digest('hex').slice(0,12);
 const pages = new Map();
 const add = (route, props) => pages.set(route + 'index.html', layout({route,site,cssVersion,...props}));
+function standalonePolicyLinks(route, locale, role) {
+  if (locale !== 'ko' || role !== 'privacy') return '';
+  return Object.entries(docs).filter(([,doc]) => doc.standalonePolicyFor)
+    .map(([target,doc]) => `<p><a class="text-link" href="${escapeHTML(relativeURL(route,target))}">${escapeHTML(doc.standalonePolicyFor)} 개인정보 처리방침</a></p>`).join('');
+}
 for (const locale of ['ko','en']) {
   const base = locale === 'en' ? 'en/' : '';
   add(base,{locale,title:'WoozyLab',description:site.home[locale].intro,content:homePage(site,apps,base,locale)});
   for (const role of ['support','privacy']) {
     const route = base+role+'/';
-    add(route,{locale,title:`${role === 'support' ? 'Support' : 'Privacy'} | WoozyLab`,content:hubPage(site,apps,route,locale,role),description:locale === 'ko' ? 'WoozyLab 앱별 지원·개인정보 안내입니다.' : 'Support and privacy information for WoozyLab apps.'});
+    add(route,{locale,title:`${role === 'support' ? 'Support' : 'Privacy'} | WoozyLab`,content:hubPage(site,apps,route,locale,role) + standalonePolicyLinks(route, locale, role),description:locale === 'ko' ? 'WoozyLab 앱별 지원·개인정보 안내입니다.' : 'Support and privacy information for WoozyLab apps.'});
   }
   for (const app of apps.filter(app=>locale === 'ko' || hasEnglishPages(app))) {
     const route = base+app.slug+'/';
@@ -32,6 +37,14 @@ for (const locale of ['ko','en']) {
       add(docRoute,{locale,app,role,title:doc.title,description:doc.title,content:documentPage(app,doc,role,locale)});
     }
   }
+}
+// An app may publish its Korean policy before its store listing and artwork are ready.
+for (const [route, doc] of Object.entries(docs)) {
+  if (!doc.standalonePolicyFor) continue;
+  const role = 'privacy';
+  const name = doc.standalonePolicyFor;
+  add(route, {role, title: doc.title, description: doc.title, hasAlternate: false,
+    content: documentPage({name}, doc, role, 'ko')});
 }
 let stale = 0;
 for (const [file,html] of pages) {
