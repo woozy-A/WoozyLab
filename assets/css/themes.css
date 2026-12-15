@@ -3,7 +3,9 @@
 .theme-glasslingo { --accent:#006e69; --soft:#e7f3f2; }
 .theme-orannamu { --accent:#304b3d; --soft:#edf1e9; }
 .theme-orannamu .product-hero h1 { max-width: 11em; }
+.theme-jongissok { --accent:#006d64; --soft:#def7ef; }
 @media (prefers-color-scheme: dark) {
+  .theme-jongissok { --accent:#5ee2c8; --soft:#193d39; }
   .theme-keypic { --accent:#96c3ff; --soft:#20364e; }
   .theme-glasslingo { --accent:#83d7ce; --soft:#1d3836; }
   .theme-orannamu { --accent:#a9c8ad; --soft:#25382d; }

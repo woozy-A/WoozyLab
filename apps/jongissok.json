@@ -1,0 +1,62 @@
+{
+  "$schema": "../schema/app.schema.json",
+  "slug": "jongissok",
+  "name": "종이쏙",
+  "status": "출시 준비",
+  "platform": "iPhone · iPad",
+  "tagline": "종이 한 장을 검색되는 PDF로",
+  "summary": "문서를 찍고 모서리를 확인한 뒤 PDF로 저장하세요. 한글과 영어를 기기에서 인식해 필요한 문장을 찾고 복사할 수 있어요.",
+  "appStoreURL": null,
+  "supportEmail": "ycw012@naver.com",
+  "marketingURL": "https://woozy-a.github.io/WoozyLab/jongissok/",
+  "supportURL": "https://woozy-a.github.io/WoozyLab/jongissok/support/",
+  "privacyURL": "https://woozy-a.github.io/WoozyLab/jongissok/privacy/",
+  "permissions": [
+    {
+      "name": "카메라",
+      "purpose": "종이 문서를 촬영하고 스캔 이미지로 저장하기 위해 카메라를 사용합니다.",
+      "required": false
+    }
+  ],
+  "privacyFacts": [
+    "종이쏙은 문서 경계 검출, 이미지 보정, 글자 인식과 본문 검색을 기기에서 처리합니다. 스캔 문서와 인식한 글자를 WoozyLab 서버로 전송하지 않습니다.",
+    "회원가입이나 로그인이 필요하지 않습니다. 앱에는 광고, 광고 추적 또는 사용 분석 도구가 없습니다.",
+    "문서는 사용자가 삭제할 때까지 앱에 보관합니다.",
+    "문의 메일은 답변 완료 후 30일 이내에 메일함과 휴지통에서 삭제합니다."
+  ],
+  "features": [
+    {
+      "title": "여러 장을 한 번에",
+      "description": "연달아 촬영하거나 사진과 PDF를 가져오세요. 페이지 순서를 바꾸고 여러 문서를 하나로 합칠 수 있어요."
+    },
+    {
+      "title": "모서리부터 밝기까지",
+      "description": "추천 영역을 확인하고 모서리와 밝기를 조절하세요. 촬영 미리보기에서 전체 영역을 다시 불러올 수도 있어요."
+    },
+    {
+      "title": "본문까지 검색",
+      "description": "제목이 기억나지 않아도 본문의 단어로 문서를 찾으세요. PDF를 저장할 때 글자 검색과 선택을 포함할지 고를 수 있어요."
+    }
+  ],
+  "screenshots": [
+    {
+      "path": "assets/screenshots/jongissok/library.png",
+      "alt": "종이쏙의 다크 모드 문서 목록과 사진·파일 가져오기, 문서 촬영 버튼"
+    }
+  ],
+  "accentColor": "#006D64",
+  "icon": "assets/jongissok-icon.png",
+  "privacyPolicyUpdatedAt": "2026-12-15",
+  "updatedAt": "2026-12-15",
+  "sourceFiles": [
+    "content/documents.json",
+    "content/document-provenance.json",
+    "content/JONGISSOK_SOURCES.md",
+    "content/sources/jongissok/2026-12-15/support.txt",
+    "content/sources/jongissok/2026-12-15/privacy.txt"
+  ],
+  "todos": [
+    "앱 출시 후 App Store 공개 URL을 확인해 추가한다.",
+    "영어 상세 페이지는 번역을 검토한 뒤 추가한다."
+  ]
+}

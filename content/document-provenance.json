@@ -145,5 +145,19 @@
     "sourceFile": "content/sources/sneakerneeds/2026-11-28/privacy.txt",
     "sourceSHA256": "3778bdc496734dbcb5122deeb46038413c5082b2bd372bb21764b4c3d02362fc",
     "bodySHA256": "f82f7ac570e7ea70155be89ab14708c4138c0869586c81e641644fdfc8d0f537"
+  },
+  {
+    "route": "jongissok/support/",
+    "source": "Jongissok iOS implementation and owner-confirmed support email retention, 2026-12-15. See content/JONGISSOK_SOURCES.md.",
+    "sourceFile": "content/sources/jongissok/2026-12-15/support.txt",
+    "sourceSHA256": "1db790f552cf65eab19942fe518fe22d9d6708f4b4ccb816df5a5fea978e5dcc",
+    "bodySHA256": "7e5069da40237974ed42c0c3724a55b9e283bc53fdabfe5965382c6fcd87d93a"
+  },
+  {
+    "route": "jongissok/privacy/",
+    "source": "Jongissok iOS implementation and owner-confirmed support email retention, 2026-12-15. See content/JONGISSOK_SOURCES.md.",
+    "sourceFile": "content/sources/jongissok/2026-12-15/privacy.txt",
+    "sourceSHA256": "e350a5f51e1728b6e35ce990021984f415680dd06d888f26462c14af0ec79f79",
+    "bodySHA256": "bffdfa727e27a7ac1d585f0f9e34332a6f7ae905e0fbe5f0b7ac3b4e342e513c"
   }
 ]
