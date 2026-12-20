@@ -4,7 +4,9 @@
 .theme-orannamu { --accent:#304b3d; --soft:#edf1e9; }
 .theme-orannamu .product-hero h1 { max-width: 11em; }
 .theme-jongissok { --accent:#006d64; --soft:#def7ef; }
+.theme-ditdash { --accent:#2457d6; --soft:#dde8ff; }
 @media (prefers-color-scheme: dark) {
+  .theme-ditdash { --accent:#afc4ff; --soft:#243b6b; }
   .theme-jongissok { --accent:#5ee2c8; --soft:#193d39; }
   .theme-keypic { --accent:#96c3ff; --soft:#20364e; }
   .theme-glasslingo { --accent:#83d7ce; --soft:#1d3836; }

@@ -1,0 +1,63 @@
+{
+  "$schema": "../schema/app.schema.json",
+  "slug": "ditdash",
+  "name": "DitDash",
+  "status": "출시 준비",
+  "platform": "iPhone",
+  "tagline": "점과 선으로 주고받는 이야기",
+  "summary": "벽 너머 친구가 보낸 신호를 풀어 보세요. 소리와 빛, 진동으로 모스부호를 익히고 직접 답장을 보내면 다음 장면이 열려요.",
+  "appStoreURL": null,
+  "supportEmail": "ycw012@naver.com",
+  "marketingURL": "https://woozy-a.github.io/WoozyLab/ditdash/",
+  "supportURL": "https://woozy-a.github.io/WoozyLab/ditdash/support/",
+  "privacyURL": "https://woozy-a.github.io/WoozyLab/ditdash/privacy/",
+  "permissions": [
+    {
+      "name": "카메라",
+      "purpose": "카메라의 후면 플래시로 점과 선을 보여 줍니다. 사진이나 동영상을 촬영하지 않습니다.",
+      "required": false
+    }
+  ],
+  "privacyFacts": [
+    "DitDash는 회원가입 없이 사용합니다. 앱에 광고나 추적, 사용 분석 도구를 넣지 않았습니다.",
+    "모스부호 변환과 학습 채점은 기기에서 처리합니다. 입력한 문구나 학습 기록을 WoozyLab 서버로 자동 전송하지 않습니다.",
+    "앱은 학습 기록 복구용 사본을 기기에 저장합니다. 읽을 수 없는 원본은 별도로 보관하며 새 기록을 시작해도 남을 수 있습니다.",
+    "카드 공유를 준비할 때 기기의 임시 폴더에 이미지가 만들어집니다.",
+    "문의 메일은 답변 완료 후 30일 이내에 메일함과 휴지통에서 삭제합니다."
+  ],
+  "features": [
+    {
+      "title": "리듬으로 시작하기",
+      "description": "짧게 세 번은 S, 길게 세 번은 O예요. 첫 수업에서 두 글자를 익히고 산장 이야기 속에서 SOS를 보내 보세요."
+    },
+    {
+      "title": "다음 장면을 여는 답장",
+      "description": "이야기 14편에서 단어의 뜻과 리듬을 먼저 익혀요. 장면 속 신호를 해독하고 상황에 맞는 답을 골라 보세요."
+    },
+    {
+      "title": "내 손으로 보내는 연습",
+      "description": "헷갈린 글자를 오답노트에서 다시 보고, 송신 키를 눌러 점과 선의 길이를 맞춰 보세요. 직접 만든 신호를 카드로 공유할 수도 있어요."
+    }
+  ],
+  "screenshots": [
+    {
+      "path": "assets/screenshots/ditdash/home.png",
+      "alt": "DitDash 홈에 사용법 보기와 산장 이야기의 첫 이야기 시작 버튼, 이야기 목록이 보이는 화면"
+    }
+  ],
+  "accentColor": "#2457D6",
+  "icon": "assets/ditdash-icon.png",
+  "privacyPolicyUpdatedAt": "2026-12-20",
+  "updatedAt": "2026-12-20",
+  "sourceFiles": [
+    "content/documents.json",
+    "content/document-provenance.json",
+    "content/DITDASH_SOURCES.md",
+    "content/sources/ditdash/2026-12-20/support.txt",
+    "content/sources/ditdash/2026-12-20/privacy.txt"
+  ],
+  "todos": [
+    "출시 후 App Store 공개 주소를 확인해 추가한다.",
+    "영어 상세 페이지는 번역을 검토한 뒤 추가한다."
+  ]
+}

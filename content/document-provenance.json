@@ -159,5 +159,19 @@
     "sourceFile": "content/sources/jongissok/2026-12-15/privacy.txt",
     "sourceSHA256": "e350a5f51e1728b6e35ce990021984f415680dd06d888f26462c14af0ec79f79",
     "bodySHA256": "bffdfa727e27a7ac1d585f0f9e34332a6f7ae905e0fbe5f0b7ac3b4e342e513c"
+  },
+  {
+    "route": "ditdash/support/",
+    "source": "DitDash iOS implementation and owner-confirmed support email retention, 2026-12-20. See content/DITDASH_SOURCES.md.",
+    "sourceFile": "content/sources/ditdash/2026-12-20/support.txt",
+    "sourceSHA256": "ea4a7df46d78d5a63fa5ad4e82d77486435c7635c9ef3f41c8df7367a2769752",
+    "bodySHA256": "34d31fe620ccc5ffa77049c5771764eaa3bda1eebe9196f332fad1072dc2b241"
+  },
+  {
+    "route": "ditdash/privacy/",
+    "source": "DitDash iOS implementation and owner-confirmed support email retention, 2026-12-20. See content/DITDASH_SOURCES.md.",
+    "sourceFile": "content/sources/ditdash/2026-12-20/privacy.txt",
+    "sourceSHA256": "5551895272bd3131f9bd1361531b5130386bac225c9995bfee3f969ab1cadb13",
+    "bodySHA256": "4e0626887b4f899a789eac87eac1e1023bd83d95079999ae08f83a5663e66376"
   }
 ]
