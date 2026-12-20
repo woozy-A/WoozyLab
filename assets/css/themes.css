@@ -5,7 +5,17 @@
 .theme-orannamu .product-hero h1 { max-width: 11em; }
 .theme-jongissok { --accent:#006d64; --soft:#def7ef; }
 .theme-ditdash { --accent:#2457d6; --soft:#dde8ff; }
+.theme-omgyeobom { --accent:#944329; --soft:#f4e8dc; }
+body.theme-omgyeobom { --text:#302a26; --muted:#65594f; --bg:#fcf9f5; --line:#e0d5ca; }
+.theme-omgyeobom .product-hero h1 { max-width: 8em; text-wrap: balance; }
+.theme-omgyeobom .document-body nav { display: flex; flex-wrap: wrap; gap: .5rem 1.2rem; margin-block: 1.2rem; }
+.theme-omgyeobom .document-body section { scroll-margin-block-start: 1.5rem; }
+.theme-omgyeobom .document-body details { border-top: 1px solid var(--line); }
+.theme-omgyeobom .document-body summary { padding-block: .8rem; cursor: pointer; font-weight: 650; color: var(--accent); }
+.theme-omgyeobom .document-body summary:focus-visible { outline: 3px solid var(--focus); outline-offset: 3px; }
 @media (prefers-color-scheme: dark) {
+  .theme-omgyeobom { --accent:#ffbc98; --soft:#4e3326; }
+  body.theme-omgyeobom { --text:#f9f1e9; --muted:#cbbcaf; --bg:#221f1c; --surface:#2c2824; --line:#54483c; }
   .theme-ditdash { --accent:#afc4ff; --soft:#243b6b; }
   .theme-jongissok { --accent:#5ee2c8; --soft:#193d39; }
   .theme-keypic { --accent:#96c3ff; --soft:#20364e; }

@@ -187,5 +187,19 @@
     "sourceFile": "content/sources/ditdash/2026-12-20/privacy.txt",
     "sourceSHA256": "5551895272bd3131f9bd1361531b5130386bac225c9995bfee3f969ab1cadb13",
     "bodySHA256": "4e0626887b4f899a789eac87eac1e1023bd83d95079999ae08f83a5663e66376"
+  },
+  {
+    "route": "omgyeobom/support/",
+    "source": "OmgyeoBom 1.0 support and privacy materials, operator-confirmed email handling and GitHub Pages hosting, 2026-12-20. See content/OMGYEOBOM_SOURCES.md.",
+    "sourceFile": "content/sources/omgyeobom/2026-12-20/support.txt",
+    "sourceSHA256": "239af153a4698810d300194c3e0b4f782b9ff764692e0746602820aab844974b",
+    "bodySHA256": "9d7ec297f386694e650dbb44d8e4c07bcd14c40a2283407446be6c028e1319c4"
+  },
+  {
+    "route": "omgyeobom/privacy/",
+    "source": "OmgyeoBom 1.0 support and privacy materials, operator-confirmed email handling and GitHub Pages hosting, 2026-12-20. See content/OMGYEOBOM_SOURCES.md.",
+    "sourceFile": "content/sources/omgyeobom/2026-12-20/privacy.txt",
+    "sourceSHA256": "28d69abd440e88d6b92e9df977739d84f710fb23b6ca76ef659e5d13efa24160",
+    "bodySHA256": "e507b58cee09bbec2b185244d2975004b1e60e7bc9255a50c8cc19c0805d9a06"
   }
 ]
