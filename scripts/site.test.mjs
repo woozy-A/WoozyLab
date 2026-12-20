@@ -104,3 +104,21 @@ test('Common style supports wrapping, focus, readable text and reduced motion',a
   for(const rule of ['font-size: 16px','focus-visible','prefers-reduced-motion','prefers-color-scheme: dark','flex-wrap: wrap','max-width: 640px']) assert.ok(css.includes(rule));
   assert.ok(!css.includes('overflow-x: hidden'),'Do not hide overflow to mask layout errors');
 });
+
+test('Mwoipna keeps the original URLs and uses the localized display name',async()=>{
+  for (const role of ['', 'support/', 'privacy/']) {
+    const korean = await read(role+'index.html');
+    const english = await read('en/'+role+'index.html');
+    assert.ok(korean.includes('<h3>뭐 입고 나가지?</h3>'));
+    assert.ok(english.includes('<h3>Mwoipna</h3>'));
+    assert.ok(english.includes('weatherfit/'+role+'" hreflang="ko"'));
+    const detail = await read('weatherfit/'+role+'index.html');
+    assert.ok(detail.includes('<title>뭐 입고 나가지?'));
+    assert.doesNotMatch(detail,/Weather[Ff]it/);
+    if (role) {
+      assert.ok(detail.includes('날씨 지역'));
+      assert.ok(detail.includes('현재 위치 사용'));
+      assert.ok(detail.includes('subject='+encodeURIComponent('뭐 입고 나가지?')));
+    }
+  }
+});

@@ -1,3 +1,15 @@
+# 뭐 입고 나가지? · 2026-12-20
+
+운영자가 요청한 새 앱 이름과 1.0 빌드 7의 지역 직접 선택을 반영했다. 기존 `weatherfit/`, `weatherfit/support/`, `weatherfit/privacy/` 경로는 모두 유지한다.
+
+- 한국어 ‘뭐 입고 나가지?’와 영어 ‘Mwoipna’는 앱의 각 언어별 `InfoPlist.strings`와 대조했다. 영어 목록은 한국어 상세로 이어지는 기존 안내를 유지한다. 미확인 영어 상세나 App Store 다운로드 링크는 만들지 않았다.
+- 앱의 `Assets.xcassets/AppIcon.appiconset/AppIcon.png`를 가공 없이 복사했다. SHA-256은 `dfe2592b930eab56ad644e0e7ce9e493a666c4ce6649b13c5bb1f81972fa69b5`다.
+- 빌드 7 준비 소스의 `WeatherRegionPicker.swift`, `RecommendationViewModel.swift`, `LocationProvider.swift`, `WeatherRepository.swift`, `SettingsView.swift`에서 기본 도시 목록과 직접 실행하는 Apple 지도 검색, 선택한 지역 이름·좌표의 기기 저장과 해제, 지역별 시간대·예보 조회를 확인했다. [Apple 지도 및 개인정보 보호](https://www.apple.com/legal/privacy/data/ko/apple-maps/)를 연결했다.
+- 기존 안내 중 추위·더위 성향은 현재 `SettingsView.swift`와 `ClothingModels.swift`에서 사용하는 ‘주로 머무는 곳’으로 바로잡았다. 운영자와 문의처, 메일 보관 기간, 코디 계획 및 추천 기록의 보관 기준은 유지했다.
+- 이전 원문을 보존하고 이번 변경에 해당하는 본문 사본을 `content/sources/weatherfit/2026-12-20/`에 따로 두었다. `content/document-provenance.json`의 `previous`는 이전 원문 및 검증 기록이다.
+
+---
+
 # WeatherFit 반영 근거 · 2026-11-06
 
 사용자가 기존 키픽 사이트에 WeatherFit 소개·지원·개인정보처리방침을 공개하도록 요청한 범위다. 기존 키픽 사이트는 현재 WoozyLab으로 연결되며, 새 호스팅을 만들지 않고 같은 GitHub Pages에 추가한다.

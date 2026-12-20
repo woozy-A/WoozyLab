@@ -10,7 +10,7 @@ const json = async name => JSON.parse(await readFile(path.join(root,name),'utf8'
 const site = await json('content/site.json');
 const docs = await json('content/documents.json');
 const allApps = await Promise.all((await readdir(path.join(root,'apps'))).filter(f=>f.endsWith('.json')).map(f=>json('apps/'+f)));
-const apps = [...allApps].sort((a,b)=>site.appOrder.indexOf(a.slug)-site.appOrder.indexOf(b.slug));
+const catalog = [...allApps].sort((a,b)=>site.appOrder.indexOf(a.slug)-site.appOrder.indexOf(b.slug));
 const css = await Promise.all(['site.css','themes.css'].map(f=>readFile(path.join(root,'assets/css',f))));
 const cssVersion = createHash('sha256').update(Buffer.concat(css)).digest('hex').slice(0,12);
 const pages = new Map();
@@ -21,6 +21,7 @@ function standalonePolicyLinks(route, locale, role) {
     .map(([target,doc]) => `<p><a class="text-link" href="${escapeHTML(relativeURL(route,target))}">${escapeHTML(doc.standalonePolicyFor)} 개인정보 처리방침</a></p>`).join('');
 }
 for (const locale of ['ko','en']) {
+  const apps = locale === 'en' ? catalog.map(app => app.nameEN ? {...app, name: app.nameEN} : app) : catalog;
   const base = locale === 'en' ? 'en/' : '';
   add(base,{locale,title:'WoozyLab',description:site.home[locale].intro,content:homePage(site,apps,base,locale)});
   for (const role of ['support','privacy']) {
