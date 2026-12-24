@@ -1,0 +1,67 @@
+{
+  "$schema": "../schema/app.schema.json",
+  "slug": "sailcoach",
+  "name": "SailCoach",
+  "status": "출시 준비",
+  "platform": "iPhone · iPad",
+  "tagline": "바람을 읽고, 배를 돌려요.",
+  "summary": "딩기요트의 방향을 바꾸고 돛을 맞추는 법을 연습해 보세요. 출항 전에는 예보를 확인하고, 돌아와서는 내가 지나온 경로를 다시 볼 수 있어요.",
+  "appStoreURL": null,
+  "supportEmail": "ycw012@naver.com",
+  "marketingURL": "https://woozy-a.github.io/WoozyLab/sailcoach/",
+  "supportURL": "https://woozy-a.github.io/WoozyLab/sailcoach/support/",
+  "privacyURL": "https://woozy-a.github.io/WoozyLab/sailcoach/privacy/",
+  "permissions": [
+    {
+      "name": "위치",
+      "purpose": "현재 위치의 예보를 확인하거나 항해 경로를 기록할 때 위치 권한을 요청합니다.",
+      "required": false
+    }
+  ],
+  "privacyFacts": [
+    "SailCoach는 회원 가입 없이 사용할 수 있습니다. 학습 진도와 항해 기록은 이 기기에 저장하며, 광고를 위해 사용자를 추적하지 않습니다.",
+    "현재 위치 예보를 요청하면 기기에서 위치를 한 번 확인합니다. 현재 위치나 최근 위치의 좌표를 Apple의 WeatherKit에 보내 풍향과 풍속을 받습니다.",
+    "‘항해 기록 시작’을 누르면 경로를 기록합니다. 기록을 끝낼 때까지 화면을 잠그거나 다른 앱으로 이동해도 위치를 계속 받을 수 있습니다.",
+    "SailCoach는 학습 진도나 항해 기록을 운영자의 서버에 전송하지 않습니다. 앱에 광고나 제3자 행동 분석 도구를 사용하지 않습니다.",
+    "기기의 백업 설정에 따라 앱 데이터가 백업에 포함될 수 있습니다. 기기에서 기록을 지워도 이전 백업에 보관된 사본은 별도로 관리해야 합니다.",
+    "학습 진도와 저장한 항해는 직접 지우거나 앱을 삭제할 때까지 기기에 보관합니다. 단순히 홈 화면에서 아이콘을 제거하거나 앱을 정리하면 데이터가 남을 수 있습니다.",
+    "문의 메일과 첨부 자료는 답변 완료 후 30일 이내에 메일함과 휴지통에서 삭제합니다.",
+    "이 웹사이트는 GitHub Pages에서 제공합니다. GitHub는 방문자의 로그인 여부와 관계없이 보안을 위해 IP 주소를 기록하고 저장합니다."
+  ],
+  "features": [
+    {
+      "title": "손끝으로 방향 바꾸기",
+      "description": "틸러를 움직일 때 배가 어느 쪽으로 도는지 살펴보세요. 시범을 따라 해 본 뒤 양쪽으로 태킹을 연습할 수 있어요."
+    },
+    {
+      "title": "바람이 불어오는 쪽 찾기",
+      "description": "출항 전에 풍각 나침반을 열고 기기를 돌려 보세요. 기기가 가리키는 방향과 예보 풍향 사이의 각도를 볼 수 있어요."
+    },
+    {
+      "title": "오늘의 항해 되짚기",
+      "description": "항해를 시작할 때 경로를 기록해 두세요. 돌아와서 지도 위로 지나온 길을 다시 따라가며 방향을 바꾼 지점을 찾아보세요."
+    }
+  ],
+  "screenshots": [
+    {
+      "path": "assets/screenshots/sailcoach/learning.png",
+      "alt": "SailCoach 학습 화면에 표시된 목표 풍각 60도와 딩기요트 그림, 시범 보고 따라 하기와 태킹 연습 메뉴"
+    }
+  ],
+  "accentColor": "#0A6B65",
+  "icon": "assets/sailcoach-icon.png",
+  "privacyPolicyUpdatedAt": "2026-12-24",
+  "updatedAt": "2026-12-24",
+  "sourceFiles": [
+    "content/documents.json",
+    "content/document-provenance.json",
+    "content/SAILCOACH_SOURCES.md",
+    "content/sources/sailcoach/2026-12-24/PrivacyPolicy.json",
+    "content/sources/sailcoach/2026-12-24/support.txt",
+    "content/sources/sailcoach/2026-12-24/privacy.txt"
+  ],
+  "todos": [
+    "앱 출시 후 App Store 공개 URL을 확인해 추가한다.",
+    "영어 상세 페이지는 번역을 검토한 뒤 추가한다."
+  ]
+}

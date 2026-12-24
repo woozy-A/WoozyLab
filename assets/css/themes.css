@@ -13,7 +13,14 @@ body.theme-omgyeobom { --text:#302a26; --muted:#65594f; --bg:#fcf9f5; --line:#e0
 .theme-omgyeobom .document-body details { border-top: 1px solid var(--line); }
 .theme-omgyeobom .document-body summary { padding-block: .8rem; cursor: pointer; font-weight: 650; color: var(--accent); }
 .theme-omgyeobom .document-body summary:focus-visible { outline: 3px solid var(--focus); outline-offset: 3px; }
+.theme-sailcoach { --accent:#0a6b65; --soft:#deeeeb; }
+body.theme-sailcoach { --text:#102832; --muted:#495e65; --bg:#f5f6f3; --line:#d6dfdc; }
+.theme-sailcoach .product-hero h1 { max-width: 7.5em; text-wrap: balance; }
+.theme-sailcoach .document-body nav { display: flex; flex-wrap: wrap; gap: .5rem 1.2rem; margin-block: 1.2rem; }
+.theme-sailcoach .document-body section { scroll-margin-block-start: 1.5rem; }
 @media (prefers-color-scheme: dark) {
+  .theme-sailcoach { --accent:#77d8cb; --soft:#1a3c40; }
+  body.theme-sailcoach { --text:#f1f8f7; --muted:#b6caca; --bg:#102028; --surface:#172c34; --line:#3c525a; }
   .theme-omgyeobom { --accent:#ffbc98; --soft:#4e3326; }
   body.theme-omgyeobom { --text:#f9f1e9; --muted:#cbbcaf; --bg:#221f1c; --surface:#2c2824; --line:#54483c; }
   .theme-ditdash { --accent:#afc4ff; --soft:#243b6b; }
