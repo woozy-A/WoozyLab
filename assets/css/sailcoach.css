@@ -1,0 +1,58 @@
+/* SailCoach 소개 페이지. 메뉴, 본문 폭과 푸터는 WoozyLab 공통 틀을 사용한다. */
+.sc-hero { grid-template-columns: .92fr 1.08fr; gap: 5%; padding-bottom: clamp(3rem, 7vw, 6rem); }
+.theme-sailcoach .sc-copy h1 { font-size: clamp(3rem, 5.5vw, 4.85rem); max-width: none; line-height: 1.13; letter-spacing: -.06em; font-weight: 800; }
+.sc-copy h1 span { display: block; color: var(--accent); }
+.sc-copy .intro { max-width: 24em; font-size: clamp(1.08rem,1.55vw,1.3rem); color: var(--muted); line-height: 1.65; }
+.sc-copy .action-links { margin-top: 2.1rem; }
+.sc-copy .primary { gap: 1.2rem; }
+.sc-visual { isolation: isolate; position: relative; display: grid; place-items: center; padding: 2.25rem 0; }
+.sc-chart { position: absolute; z-index: -1; inset: 0; width: 100%; height: 100%; border-radius: 1.75rem; }
+.sc-device { display: block; width: min(250px, 53%); border-radius: 14%/6.45%; box-shadow: 0 0 0 5px #0c2633,0 0 0 7px #62757e,0 20px 36px 2px #022d3940; }
+.sc-device:focus-visible { border-radius: 14%/6.45%; outline-offset: 12px; }
+.sc-device img { border-radius: inherit; width: 100%; }
+.sc-tour { --mist: #93e4d6; background: #092c38; color: #fbfaf7; position: relative; padding: 4.25rem 6%; min-height: 690px; border-radius: 1.75rem; scroll-margin-top: 1rem; }
+.sc-tour .eyebrow { color: var(--mist); font-size:.8rem; margin-bottom: 1rem; }
+.sc-tour h2 { font-size: clamp(1.7rem,3.4vw,2.95rem); letter-spacing:-.05em; max-width: 62%; margin-bottom: 2.2rem; }
+.sc-switch { display: grid; width: 54%; min-inline-size: 0; border: 0; margin: 0; padding: 0; grid-template-columns: repeat(2, minmax(0,1fr)); column-gap: 1.25rem; }
+.sc-switch legend,.sc-switch input { position:absolute; width:1px; height:1px; opacity:0; clip-path:inset(50%); }
+.sc-switch label { display:flex; align-items:center; gap: .8rem; cursor:pointer; padding:.95rem .12rem; color:#d2e1e5; border-bottom: 1px solid #46616a; font-size:1.12rem; font-weight:600; min-height:48px; letter-spacing:-.035em; word-break:keep-all; }
+.sc-switch label span { font: .79rem ui-monospace,monospace; color:#a1bdc2; }
+.sc-switch input:checked + label { border-color:var(--mist); box-shadow:0 1px 0 var(--mist); }
+.sc-switch input:checked + label, .sc-switch input:checked + label span, .sc-switch label:hover { color: var(--mist); }
+.sc-switch input:focus-visible + label { outline:3px solid #ffbb57; outline-offset:3px; }
+.sc-pane { display:none; }
+.sc-switch input:checked + label + .sc-pane { display:contents; }
+.sc-pane p { grid-column:1/-1; grid-row:4; font-size:1.16rem; line-height:1.7; margin:2.2rem 0 1rem; max-width:24em; min-height: 6.4em; letter-spacing:-.02em; }
+.sc-pane .sc-device { position:absolute; right: 10%; top:50%; transform: translateY(-50%); width: min(27%, 265px); box-shadow:0 0 0 5px #031d26,0 0 0 7px #718991,0 20px 34px #00121661; }
+.sc-pane .sc-device:focus-visible { outline-color: #ffbb57; }
+.sc-note { font-size:.875rem; color:#b6cdd1; max-width:54%; margin:0; }
+.sc-guide { display:grid; grid-template-columns:1fr 1.55fr; gap: 2rem; margin:5rem 0 1.25rem; }
+.sc-guide p { max-width:34em; font-size:1.06rem; color:var(--muted); }
+.sc-guide .action-links { margin-top:1.8rem; font-weight:600; }
+@media (max-width: 860px) {
+  .sc-hero { gap: 2rem; }
+  .sc-copy .action-links { gap:.8rem; margin-top:1.25rem; }
+  .sc-tour { min-height:570px; padding: 3rem 5%; }
+  .sc-switch { column-gap: .9rem; }
+  .sc-switch label { font-size:1rem; gap:.4rem; }
+  .sc-pane p { font-size:1.04rem; }
+  .sc-guide { grid-template-columns:1fr 2fr; }
+}
+@media (max-width: 720px) {
+  .sc-hero, .sc-guide { grid-template-columns: minmax(0,1fr); }
+  .sc-copy .product-identity { margin-bottom:1.5rem; }
+  .theme-sailcoach .sc-copy h1 { font-size:clamp(2.7rem,10vw,3.55rem); }
+  .sc-copy .intro { font-size:1.06rem; max-width: 30em; }
+  .sc-visual { padding-block: 1.95rem; }
+  .sc-device { width: min(64%, 235px); }
+  .sc-guide { margin-top:3.5rem; gap:.3rem; }
+  .sc-tour { padding: 2.15rem 6% 1.7rem; }
+  .sc-tour h2, .sc-note { max-width:none; }
+  .sc-tour h2 { margin-bottom:1.2rem; font-size:clamp(1.38rem,5.6vw,1.9rem); }
+  .sc-switch { width:100%; }
+  .sc-switch label { padding:.65rem 0; font-size:.98rem; }
+  .sc-pane p { margin-block:1.35rem 1.5rem; min-height:5.3em; font-size:1rem; }
+  .sc-pane .sc-device { position:static; transform:none; grid-column:1/-1; grid-row:5; width:min(78%,245px); margin:auto; }
+  .sc-note { margin-top:1.75rem; font-size:.82rem; text-align:center; }
+}
+@media(prefers-color-scheme:dark){.sc-copy .primary{color:#092c38}.sc-tour{background:#0b323e;box-shadow:inset 0 0 0 1px #36555e}}

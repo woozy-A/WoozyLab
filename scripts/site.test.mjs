@@ -122,3 +122,18 @@ test('Mwoipna keeps the original URLs and uses the localized display name',async
     }
   }
 });
+
+test('SailCoach pairs each practice screen with one accessible selector', async () => {
+  const app = await json('apps/sailcoach.json');
+  const html = await read('sailcoach/index.html');
+  assert.equal(app.screenshots.length, app.features.length + 1);
+  assert.equal(html.match(/type="radio"/g)?.length, app.features.length);
+  assert.equal(html.match(/type="radio"[^>]* checked/g)?.length, 1);
+  for (const [index, feature] of app.features.entries()) {
+    const shot = app.screenshots[index + 1];
+    assert.ok(html.includes(`for="sl-${index}"`));
+    assert.ok(html.includes(`id="sl-description-${index}">${escapeHTML(feature.description)}`));
+    assert.ok(html.includes(`alt="${escapeHTML(shot.alt)}" src="${relativeURL('sailcoach/', shot.path)}"`));
+  }
+  for (const id of ['sailcoach','screens','support','privacy']) assert.ok(html.includes(`id="${id}"`));
+});

@@ -32,22 +32,58 @@
   ],
   "features": [
     {
-      "title": "손끝으로 방향 바꾸기",
-      "description": "틸러를 움직일 때 배가 어느 쪽으로 도는지 살펴보세요. 시범을 따라 해 본 뒤 양쪽으로 태킹을 연습할 수 있어요."
+      "title": "직접 조작",
+      "description": "틸러로 배를 돌리고, 시트를 당기거나 풀어 돛을 맞춰 보세요. 위에서 본 모습과 3D 화면을 오갈 수 있어요."
     },
     {
-      "title": "바람이 불어오는 쪽 찾기",
-      "description": "출항 전에 풍각 나침반을 열고 기기를 돌려 보세요. 기기가 가리키는 방향과 예보 풍향 사이의 각도를 볼 수 있어요."
+      "title": "태킹",
+      "description": "배의 앞쪽이 바람을 정면으로 지나면 바람을 받는 쪽이 어떻게 바뀔까요? 세 장면을 보고 답을 골라 보세요."
     },
     {
-      "title": "오늘의 항해 되짚기",
-      "description": "항해를 시작할 때 경로를 기록해 두세요. 돌아와서 지도 위로 지나온 길을 다시 따라가며 방향을 바꾼 지점을 찾아보세요."
+      "title": "코스 읽기",
+      "description": "8자 코스와 삼각 코스를 번갈아 보며 어느 쪽으로 마크를 돌아야 하는지 익혀 보세요."
+    },
+    {
+      "title": "출항 전",
+      "description": "예보를 보고 구명조끼 착용, 강사 브리핑, 휴대폰 방수 처리를 확인하세요."
+    },
+    {
+      "title": "풍각 나침반",
+      "description": "화면 위쪽을 배의 앞쪽으로 생각하고 기기를 돌려 보세요. 예보 바람이 어느 쪽에서 몇 도로 들어오는지 알 수 있어요."
+    },
+    {
+      "title": "항해 복기",
+      "description": "기록한 경로를 지도에서 다시 따라가 보세요. 재생 막대를 움직여 방향을 바꾼 순간의 속도를 살펴볼 수 있어요."
     }
   ],
   "screenshots": [
     {
       "path": "assets/screenshots/sailcoach/learning.png",
-      "alt": "SailCoach 학습 화면에 표시된 목표 풍각 60도와 딩기요트 그림, 시범 보고 따라 하기와 태킹 연습 메뉴"
+      "alt": "목표 풍각 60도와 시범 따라 하기, 태킹 연습이 있는 학습 홈"
+    },
+    {
+      "path": "assets/screenshots/sailcoach/practice.png",
+      "alt": "3D 딩기요트와 틸러·시트 조작 화면"
+    },
+    {
+      "path": "assets/screenshots/sailcoach/exit.png",
+      "alt": "태킹 시범의 마지막 장면에서 바람을 받는 쪽이 바뀌는 그림"
+    },
+    {
+      "path": "assets/screenshots/sailcoach/course.png",
+      "alt": "마크 두 개를 지나는 8자 코스와 삼각 코스 교재"
+    },
+    {
+      "path": "assets/screenshots/sailcoach/brief.png",
+      "alt": "모의 예보와 구명조끼, 강사 브리핑, 휴대폰 방수 확인 항목"
+    },
+    {
+      "path": "assets/screenshots/sailcoach/compass.png",
+      "alt": "모의 예보 바람이 왼쪽에서 불 때 풍각 60도를 표시한 나침반"
+    },
+    {
+      "path": "assets/screenshots/sailcoach/map.png",
+      "alt": "바다 위 예시 항해를 중간부터 다시 볼 수 있는 항적 지도와 재생 막대"
     }
   ],
   "accentColor": "#0A6B65",

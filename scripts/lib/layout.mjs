@@ -43,7 +43,7 @@ export function layout({route, canonicalRoute = route, locale = 'ko', title, des
   <link rel="canonical" href="https://woozy-a.github.io/WoozyLab/${canonicalRoute}">
   ${hasAlternate ? `<link rel="alternate" hreflang="${locale}" href="${url(route)}"><link rel="alternate" hreflang="${english ? 'ko' : 'en'}" href="${url(alternate)}">` : ''}
   <link rel="stylesheet" href="${url('assets/css/site.css')}?v=${cssVersion}">
-  <link rel="stylesheet" href="${url('assets/css/themes.css')}?v=${cssVersion}">
+  <link rel="stylesheet" href="${url('assets/css/themes.css')}?v=${cssVersion}">${route === 'sailcoach/' ? `\n  <link rel="stylesheet" href="${url('assets/css/sailcoach.css')}?v=1.0">` : ''}
   ${app ? `<link rel="icon" href="${url(app.icon)}">` : ''}
 </head>
 <body class="site-page ${app ? `theme-${app.slug}` : 'home-page'}">

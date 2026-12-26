@@ -10,6 +10,7 @@
 
   <link rel="stylesheet" href="../assets/css/site.css?v=345e4da96112">
   <link rel="stylesheet" href="../assets/css/themes.css?v=345e4da96112">
+  <link rel="stylesheet" href="../assets/css/sailcoach.css?v=1.0">
   <link rel="icon" href="../assets/sailcoach-icon.png">
 </head>
 <body class="site-page theme-sailcoach">
@@ -21,10 +22,83 @@
     </nav>
     <nav class="app-nav" aria-label="SailCoach 메뉴"><a class="app-nav-name" href="./"><img src="../assets/sailcoach-icon.png" width="28" height="28" alt="">SailCoach</a><div><a href="./" aria-current="page">소개</a><a href="./support/">고객지원</a><a href="./privacy/">개인정보</a></div></nav>
   </header>
-  <main id="main" class="page-shell"><section class="product-hero" aria-labelledby="product-title"><div><div class="product-identity"><img src="../assets/sailcoach-icon.png" width="64" height="64" alt=""><span>SailCoach<small>iPhone · iPad · 출시 준비</small></span></div><h1 id="product-title">바람을 읽고, 배를 돌려요.</h1><p class="intro">딩기요트의 방향을 바꾸고 돛을 맞추는 법을 연습해 보세요. 출항 전에는 예보를 확인하고, 돌아와서는 내가 지나온 경로를 다시 볼 수 있어요.</p><div class="action-links"><a class="button primary" href="./support/">사용·지원 안내</a><a class="text-link" href="./privacy/">개인정보 처리방침 ↗</a></div></div><figure class="product-preview"><img src="../assets/screenshots/sailcoach/learning.png" width="1260" height="2736" alt="SailCoach 학습 화면에 표시된 목표 풍각 60도와 딩기요트 그림, 시범 보고 따라 하기와 태킹 연습 메뉴"><figcaption>출시 준비 중인 앱 화면</figcaption></figure></section>
-  <section class="features-section" id="sailcoach" aria-labelledby="features-title"><div class="section-heading"><p class="eyebrow">INSIDE SAILCOACH</p><h2 id="features-title">필요한 순간에, 필요한 만큼.</h2></div><div class="feature-grid"><article class="feature"><span class="feature-number">01</span><h3>손끝으로 방향 바꾸기</h3><p>틸러를 움직일 때 배가 어느 쪽으로 도는지 살펴보세요. 시범을 따라 해 본 뒤 양쪽으로 태킹을 연습할 수 있어요.</p></article><article class="feature"><span class="feature-number">02</span><h3>바람이 불어오는 쪽 찾기</h3><p>출항 전에 풍각 나침반을 열고 기기를 돌려 보세요. 기기가 가리키는 방향과 예보 풍향 사이의 각도를 볼 수 있어요.</p></article><article class="feature"><span class="feature-number">03</span><h3>오늘의 항해 되짚기</h3><p>항해를 시작할 때 경로를 기록해 두세요. 돌아와서 지도 위로 지나온 길을 다시 따라가며 방향을 바꾼 지점을 찾아보세요.</p></article></div></section>
-
-  <section class="product-help" id="support"><h2>사용 중 궁금한 점이 있다면.</h2><div class="action-links"><a href="./support/">SailCoach 고객지원 ↗</a><a id="privacy" href="./privacy/">개인정보 처리방침 ↗</a><a href="mailto:ycw012@naver.com">Contact ↗</a></div></section></main>
+  <main id="main" class="page-shell"><section class="product-hero sc-hero" aria-labelledby="product-title">
+    <div class="sc-copy">
+      <div class="product-identity"><img src="../assets/sailcoach-icon.png" width="64" height="64" alt=""><span>SailCoach<small>iPhone · iPad · 출시 준비</small></span></div>
+      <h1 id="product-title">바람을 읽고, <span>배를 돌려요.</span></h1>
+      <p class="intro">딩기요트의 방향을 바꾸고 돛을 맞추는 법을 연습해 보세요. 출항 전에는 예보를 확인하고, 돌아와서는 내가 지나온 경로를 다시 볼 수 있어요.</p>
+      <div class="action-links"><a class="button primary" href="#screens">앱 화면 둘러보기 <span aria-hidden="true">↓</span></a><a href="./support/">사용·지원 안내 ↗</a></div>
+    </div>
+    <div class="sc-visual">
+      <svg class="sc-chart" viewBox="0 0 560 610" preserveAspectRatio="xMidYMid slice" aria-hidden="true" fill="none">
+        <defs>
+          <pattern id="chart-grid" width="46" height="46" patternUnits="userSpaceOnUse"><path d="M0 46V0H46" stroke="#116978" stroke-opacity=".18"/><path d="M20 23h6m-3-3v6" stroke="#206f77" stroke-opacity=".28"/></pattern>
+          <path id="base-shore" d="M-30 283C84 261 59 180 131 164S227 125 232-35H-30Z"/>
+          <g id="coast"><use href="#base-shore" fill="#b0ddda" stroke="#bee4df" stroke-width="78"/><use href="#base-shore" stroke="#dbf1e7" stroke-width="42"/><use href="#base-shore" fill="#cec388" stroke="#f8efd4" stroke-width="18"/><use href="#base-shore" fill="#acbf90" stroke="#f7d8a0" stroke-width="6"/></g>
+        </defs>
+        <rect fill="#a9dfe1" width="560" height="610"/>
+        <use href="#coast" transform="translate(-84 -55)"/><use href="#coast" transform="translate(666 626) rotate(180)"/>
+        <rect width="560" height="610" fill="url(#chart-grid)"/>
+        <g stroke="#166370" opacity=".48"><circle cx="280" cy="305" r="224" stroke-dasharray="1.6 10.12" stroke-width="10"/><circle cx="280" cy="305" r="238"/><path d="M16 305H544M280 36V574" stroke-dasharray="2 4"/></g>
+        <path d="M-6 514Q49 536 81 517C173 459 12 370 82 312S527 190 487 112C453 47 400 148 494 182Q538 198 572 159" stroke="#12586a" stroke-width="2.6" stroke-dasharray="7 7"/>
+        <g fill="#ffb440" stroke="#163b46" stroke-width="2.6"><circle cx="91" cy="441" r="12"/><circle cx="467" cy="128" r="12"/></g>
+        <path d="M57 304L68 284L79 304Z" fill="#d64d30"/>
+      </svg>
+      <a class="sc-device" href="../assets/screenshots/sailcoach/learning.png" aria-label="목표 풍각 60도와 시범 따라 하기, 태킹 연습이 있는 학습 홈 크게 보기"><img alt="목표 풍각 60도와 시범 따라 하기, 태킹 연습이 있는 학습 홈" src="../assets/screenshots/sailcoach/learning.png" width="1320" height="2868" fetchpriority="high"></a>
+    </div>
+  </section>
+  <section class="sc-tour" id="screens" aria-labelledby="sc-title">
+    <p id="sailcoach" class="eyebrow">SAILCOACH　/　미리보기</p>
+    <h2 id="sc-title">첫 조작부터 항해 복기까지</h2>
+    <fieldset class="sc-switch">
+      <legend>보고 싶은 연습 화면 선택</legend>
+      <input id="sl-0" name="sc-view" type="radio" aria-describedby="sl-description-0" checked>
+    <label for="sl-0"><span aria-hidden="true">01</span>직접 조작</label>
+    <div class="sc-pane">
+      <p id="sl-description-0">틸러로 배를 돌리고, 시트를 당기거나 풀어 돛을 맞춰 보세요. 위에서 본 모습과 3D 화면을 오갈 수 있어요.</p>
+      <a class="sc-device" href="../assets/screenshots/sailcoach/practice.png" aria-label="3D 딩기요트와 틸러·시트 조작 화면 크게 보기"><img alt="3D 딩기요트와 틸러·시트 조작 화면" src="../assets/screenshots/sailcoach/practice.png" width="1320" height="2868" loading="lazy"></a>
+    </div>
+    <input id="sl-1" name="sc-view" type="radio" aria-describedby="sl-description-1" >
+    <label for="sl-1"><span aria-hidden="true">02</span>태킹</label>
+    <div class="sc-pane">
+      <p id="sl-description-1">배의 앞쪽이 바람을 정면으로 지나면 바람을 받는 쪽이 어떻게 바뀔까요? 세 장면을 보고 답을 골라 보세요.</p>
+      <a class="sc-device" href="../assets/screenshots/sailcoach/exit.png" aria-label="태킹 시범의 마지막 장면에서 바람을 받는 쪽이 바뀌는 그림 크게 보기"><img alt="태킹 시범의 마지막 장면에서 바람을 받는 쪽이 바뀌는 그림" src="../assets/screenshots/sailcoach/exit.png" width="1320" height="2868" loading="lazy"></a>
+    </div>
+    <input id="sl-2" name="sc-view" type="radio" aria-describedby="sl-description-2" >
+    <label for="sl-2"><span aria-hidden="true">03</span>코스 읽기</label>
+    <div class="sc-pane">
+      <p id="sl-description-2">8자 코스와 삼각 코스를 번갈아 보며 어느 쪽으로 마크를 돌아야 하는지 익혀 보세요.</p>
+      <a class="sc-device" href="../assets/screenshots/sailcoach/course.png" aria-label="마크 두 개를 지나는 8자 코스와 삼각 코스 교재 크게 보기"><img alt="마크 두 개를 지나는 8자 코스와 삼각 코스 교재" src="../assets/screenshots/sailcoach/course.png" width="1320" height="2868" loading="lazy"></a>
+    </div>
+    <input id="sl-3" name="sc-view" type="radio" aria-describedby="sl-description-3" >
+    <label for="sl-3"><span aria-hidden="true">04</span>출항 전</label>
+    <div class="sc-pane">
+      <p id="sl-description-3">예보를 보고 구명조끼 착용, 강사 브리핑, 휴대폰 방수 처리를 확인하세요.</p>
+      <a class="sc-device" href="../assets/screenshots/sailcoach/brief.png" aria-label="모의 예보와 구명조끼, 강사 브리핑, 휴대폰 방수 확인 항목 크게 보기"><img alt="모의 예보와 구명조끼, 강사 브리핑, 휴대폰 방수 확인 항목" src="../assets/screenshots/sailcoach/brief.png" width="1320" height="2868" loading="lazy"></a>
+    </div>
+    <input id="sl-4" name="sc-view" type="radio" aria-describedby="sl-description-4" >
+    <label for="sl-4"><span aria-hidden="true">05</span>풍각 나침반</label>
+    <div class="sc-pane">
+      <p id="sl-description-4">화면 위쪽을 배의 앞쪽으로 생각하고 기기를 돌려 보세요. 예보 바람이 어느 쪽에서 몇 도로 들어오는지 알 수 있어요.</p>
+      <a class="sc-device" href="../assets/screenshots/sailcoach/compass.png" aria-label="모의 예보 바람이 왼쪽에서 불 때 풍각 60도를 표시한 나침반 크게 보기"><img alt="모의 예보 바람이 왼쪽에서 불 때 풍각 60도를 표시한 나침반" src="../assets/screenshots/sailcoach/compass.png" width="1320" height="2868" loading="lazy"></a>
+    </div>
+    <input id="sl-5" name="sc-view" type="radio" aria-describedby="sl-description-5" >
+    <label for="sl-5"><span aria-hidden="true">06</span>항해 복기</label>
+    <div class="sc-pane">
+      <p id="sl-description-5">기록한 경로를 지도에서 다시 따라가 보세요. 재생 막대를 움직여 방향을 바꾼 순간의 속도를 살펴볼 수 있어요.</p>
+      <a class="sc-device" href="../assets/screenshots/sailcoach/map.png" aria-label="바다 위 예시 항해를 중간부터 다시 볼 수 있는 항적 지도와 재생 막대 크게 보기"><img alt="바다 위 예시 항해를 중간부터 다시 볼 수 있는 항적 지도와 재생 막대" src="../assets/screenshots/sailcoach/map.png" width="1320" height="2868" loading="lazy"></a>
+    </div>
+    </fieldset>
+    <p class="sc-note">화면을 누르면 크게 볼 수 있어요. 예보와 항해 기록은 예시입니다.</p>
+  </section>
+  <section class="sc-guide" id="support" aria-label="사용 안내">
+    <h2>물에 나가기 전에</h2>
+    <div>
+      <p>iOS 17 또는 iPadOS 17 이상에서 사용할 수 있어요. 회원 가입이나 위치 권한 없이도 교재를 읽고 조작을 연습할 수 있습니다.</p>
+      <p>풍각 나침반은 예보 풍향을 사용해요. 현장의 바람과 다를 수 있으니 실제 항해에서는 강사의 안내와 현장 상황을 먼저 확인하세요.</p>
+      <div class="action-links"><a href="./support/">고객지원 ↗</a><a id="privacy" href="./privacy/">개인정보 처리방침 ↗</a><a href="mailto:ycw012@naver.com">이메일 문의 ↗</a></div>
+    </div>
+  </section></main>
   <footer class="site-footer"><div class="footer-inner"><div><a class="site-brand" href="../">WoozyLab.</a><p>© 2026 WoozyLab</p></div><nav class="footer-links" aria-label="푸터 메뉴"><a href="../support/">Support</a><a href="../privacy/">Privacy Policy</a><a href="mailto:ycw012@naver.com">Contact · ycw012@naver.com</a></nav></div></footer>
 </body>
 </html>

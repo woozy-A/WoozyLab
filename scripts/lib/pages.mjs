@@ -1,4 +1,5 @@
 import { escapeHTML as e, relativeURL, appRoute, hasEnglishPages } from './layout.mjs';
+import { sailCoachProduct } from './sailcoach.mjs';
 
 const englishKeyPic = {
   status: 'Available',
@@ -42,6 +43,7 @@ export function productPage(app, route, locale) {
   const english = locale === 'en';
   const copy = english ? {...app, ...(app.english ?? englishKeyPic)} : app;
   const url = target => e(relativeURL(route,target));
+  if (app.slug === 'sailcoach' && !english) return sailCoachProduct(app, url);
   const shots = app.screenshots;
   const visual = shots.length ? `<figure class="product-preview"><img src="${url(shots[0].path)}" width="1260" height="2736" alt="${e(shots[0].alt)}"><figcaption>출시 준비 중인 앱 화면</figcaption></figure>` : `<div class="product-symbol"><img src="${url(app.icon)}" width="240" height="240" alt="${e(app.name)} ${english ? 'app icon' : '앱 아이콘'}"></div>`;
   const featureHeading = app.slug === 'beyondthebricks'
