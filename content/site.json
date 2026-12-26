@@ -29,5 +29,14 @@
     "image": "assets/babpick-preview.jpg",
     "description": "오늘 상태를 고르면 점심 메뉴를 추천하고, 결정한 메뉴를 점심로그에 남겨주는 웹 도구입니다.",
     "descriptionEN": "Choose how you feel today, get a lunch suggestion, and save your final choice to a simple lunch log."
+  },
+  "research": {
+    "name": "TrafficLab",
+    "route": "trafficlab/",
+    "image": "assets/trafficlab-road.svg",
+    "alt": "위에서 본 양방향 도로에서 아래쪽 두 차로에만 집계 구역과 세로 기준선을 그린 예시",
+    "altEN": "A diagram of a two-way road with a counting line across only the two lower lanes",
+    "description": "도로 영상을 로컬에서 분석해 차로와 방향별로 차량을 세고, AI가 차종을 어떻게 구분하는지 연구합니다.",
+    "descriptionEN": "A local research project on counting vehicles by lane and direction and comparing vehicle classification models."
   }
 }

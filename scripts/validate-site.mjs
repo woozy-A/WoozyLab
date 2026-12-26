@@ -307,6 +307,7 @@ for (const app of apps) {
 }
 
 const requiredPublicFiles = [
+  "trafficlab/index.html",
   "index.html",
   "support/index.html",
   "privacy/index.html",

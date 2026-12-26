@@ -3,6 +3,7 @@ import path from 'node:path';
 import { fileURLToPath } from 'node:url';
 import { createHash } from 'node:crypto';
 import { layout, hasEnglishPages, relativeURL, escapeHTML } from './lib/layout.mjs';
+import { trafficLabPage } from './lib/trafficlab.mjs';
 import { homePage, hubPage, productPage, documentPage } from './lib/pages.mjs';
 
 const root = path.resolve(path.dirname(fileURLToPath(import.meta.url)), '..');
@@ -39,6 +40,11 @@ for (const locale of ['ko','en']) {
     }
   }
 }
+add(site.research.route, {
+  locale: 'ko', hasAlternate: false, title: 'TrafficLab | WoozyLab',
+  description: site.research.description, content: trafficLabPage(site.research)
+});
+
 // An app may publish its Korean policy before its store listing and artwork are ready.
 for (const [route, doc] of Object.entries(docs)) {
   if (!doc.standalonePolicyFor) continue;

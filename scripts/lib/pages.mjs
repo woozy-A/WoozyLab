@@ -1,4 +1,5 @@
 import { escapeHTML as e, relativeURL, appRoute, hasEnglishPages } from './layout.mjs';
+import { researchCard } from './trafficlab.mjs';
 import { sailCoachProduct } from './sailcoach.mjs';
 
 const englishKeyPic = {
@@ -28,6 +29,7 @@ export function homePage(site, apps, route, locale) {
   return `<header class="page-heading home-heading"><p class="eyebrow">INDEPENDENT APPS &amp; EXPERIMENTS</p><h1>${copy.title}</h1><p class="intro">${e(copy.intro)}</p></header>
   <section id="apps" class="catalog-section" aria-labelledby="apps-title"><div class="section-heading section-heading-row"><h2 id="apps-title">Apps</h2><p>${english ? 'Tools for work. Stories for life.' : '일상을 돕는 도구, 일상 밖의 발견.'}</p></div><div class="app-grid">${apps.map(app=>appCard(app, route, locale, '', 'home')).join('')}</div></section>
   <section id="web-labs" class="web-labs-section" aria-labelledby="web-labs-title"><div class="section-heading section-heading-row"><h2 id="web-labs-title">Web Labs</h2><p>${english ? 'Small experiments. Open right in your browser.' : '설치 없이 바로 써보는 작은 실험.'}</p></div><a class="web-lab-card" href="${e(lab.url)}"><img src="${url(lab.image)}" width="1280" height="720" loading="lazy" alt="${english ? 'Babpick lunch recommendation screen' : '밥픽 웹앱의 점심 추천 화면'}"><div><p class="eyebrow">LUNCH PICKER</p><h3>${e(english ? lab.nameEN : lab.name)}</h3><p>${e(english ? lab.descriptionEN : lab.description)}</p><span class="text-link">${english ? 'Open on the web' : '웹에서 바로 쓰기'} ↗</span></div></a></section>
+  ${researchCard(site.research, route, locale)}
   <section id="contact" class="contact-section" aria-labelledby="contact-title"><div><p class="eyebrow">LET’S TALK</p><h2 id="contact-title">${english ? 'A question or an idea?' : '궁금한 점이나 아이디어가 있나요?'}</h2><p>${english ? 'For app-specific help, please use the Support page.' : '앱 사용 문의는 Support에서 해당 앱을 선택해 주세요.'}</p></div><a href="mailto:${e(site.contactEmail)}">${e(site.contactEmail)} ↗</a></section>`;
 }
 

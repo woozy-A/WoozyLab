@@ -13,7 +13,7 @@ const apps = await Promise.all((await readdir(path.join(root,'apps'))).filter(f=
 const site = await json('content/site.json');
 const documents = await json('content/documents.json');
 const provenance = await json('content/document-provenance.json');
-const routes = ['', 'support/', 'privacy/', 'en/', 'en/support/', 'en/privacy/', ...apps.flatMap(a=>['','support/','privacy/'].map(role=>a.slug+'/'+role)), 'en/keypic/','en/keypic/support/','en/keypic/privacy/','en/glasslingo/','en/glasslingo/support/','en/glasslingo/privacy/'];
+const routes = ['', 'trafficlab/', 'support/', 'privacy/', 'en/', 'en/support/', 'en/privacy/', ...apps.flatMap(a=>['','support/','privacy/'].map(role=>a.slug+'/'+role)), 'en/keypic/','en/keypic/support/','en/keypic/privacy/','en/glasslingo/','en/glasslingo/support/','en/glasslingo/privacy/'];
 
 test('Relative paths preserve local previews, nested URLs and anchors',()=>{
   assert.equal(relativeURL('', 'keypic/'), './keypic/');
@@ -136,4 +136,15 @@ test('SailCoach pairs each practice screen with one accessible selector', async 
     assert.ok(html.includes(`alt="${escapeHTML(shot.alt)}" src="${relativeURL('sailcoach/', shot.path)}"`));
   }
   for (const id of ['sailcoach','screens','support','privacy']) assert.ok(html.includes(`id="${id}"`));
+});
+
+test('TrafficLab is a local research project with a Korean introduction only', async()=>{
+  const detail = await read('trafficlab/index.html');
+  assert.ok(detail.includes('도로 영상 분석 연구 · 개발 중'));
+  assert.ok(detail.includes('국가교통정보센터(ITS) CCTV 화상자료'));
+  assert.ok(detail.includes('이용 승인을 받은 뒤'));
+  assert.doesNotMatch(detail, /127[.]0[.]0[.]1|localhost|<video|<iframe|<form|App Store|apiKey|ITS_API_KEY|[.]sqlite|[.]webm|data:image/i);
+  assert.ok(!site.appOrder.includes('trafficlab'));
+  assert.ok((await read('index.html')).includes('href="./trafficlab/"'));
+  assert.ok((await read('en/index.html')).includes('href="../trafficlab/" hreflang="ko"'));
 });
