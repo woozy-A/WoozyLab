@@ -204,16 +204,16 @@
   },
   {
     "route": "sailcoach/support/",
-    "source": "SailCoach iOS app, bundled PrivacyPolicy.json, owner-confirmed support email retention and GitHub Pages hosting, 2026-12-24. See content/SAILCOACH_SOURCES.md.",
-    "sourceFile": "content/sources/sailcoach/2026-12-24/support.txt",
-    "sourceSHA256": "bf084c8ef75b97a6af9441cb1b114a656078d7ecc2d8be4f86b488714c8f876b",
-    "bodySHA256": "93f6ee1641fcf5df45bb8c741581d066856b63e120073b7bd2ae4af46ca92b95"
+    "source": "SailCoach iOS app, bundled PrivacyPolicy.json, owner-confirmed support email retention and GitHub Pages hosting, 2026-12-26. See content/SAILCOACH_SOURCES.md.",
+    "sourceFile": "content/sources/sailcoach/2026-12-26/support.txt",
+    "sourceSHA256": "7b7c55250f18459561218a09d57884bf72c16278641296705b9b1428051b23f6",
+    "bodySHA256": "39f89a40ab1a46edce78d2c9837cd4b145582b2dea4aa854207f406588a3bf35"
   },
   {
     "route": "sailcoach/privacy/",
-    "source": "SailCoach iOS app, bundled PrivacyPolicy.json, owner-confirmed support email retention and GitHub Pages hosting, 2026-12-24. See content/SAILCOACH_SOURCES.md.",
-    "sourceFile": "content/sources/sailcoach/2026-12-24/privacy.txt",
-    "sourceSHA256": "c851ec3e2005c08536b6c5decf5a8a2765db79b501755674ccb0ce8b1d14c8f0",
-    "bodySHA256": "e2841f9fb7d5044106bc977f3bd536c043273af671e720de454e45c418e1a175"
+    "source": "SailCoach iOS app, bundled PrivacyPolicy.json, owner-confirmed support email retention and GitHub Pages hosting, 2026-12-26. See content/SAILCOACH_SOURCES.md.",
+    "sourceFile": "content/sources/sailcoach/2026-12-26/privacy.txt",
+    "sourceSHA256": "12ea16889b314b26f233d034c7afe4a9f92ac9dc1240bb1b610d72e6dedf2144",
+    "bodySHA256": "fade61a6755b88418b03c1461f3911186da42e661c8d4447fa6c08eac8b7e948"
   }
 ]

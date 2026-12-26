@@ -14,17 +14,19 @@
   "permissions": [
     {
       "name": "위치",
-      "purpose": "현재 위치의 예보를 확인하거나 항해 경로를 기록할 때 위치 권한을 요청합니다.",
+      "purpose": "현재 위치의 예보를 확인하거나 항해 경로를 기록할 때 위치 권한을 요청합니다. 위치 권한이 있으면 풍각 나침반을 연습하는 동안 진북 보정에도 위치를 사용합니다.",
       "required": false
     }
   ],
   "privacyFacts": [
     "SailCoach는 회원 가입 없이 사용할 수 있습니다. 학습 진도와 항해 기록은 이 기기에 저장하며, 광고를 위해 사용자를 추적하지 않습니다.",
     "현재 위치 예보를 요청하면 기기에서 위치를 한 번 확인합니다. 현재 위치나 최근 위치의 좌표를 Apple의 WeatherKit에 보내 풍향과 풍속을 받습니다.",
+    "풍각 나침반은 화면 위쪽이 가리키는 방향과 예보 풍향을 비교합니다. 위치 권한이 있으면 기기에서 진북을 보정하는 데 위치를 사용합니다. 보정용 위치는 예보 서비스에 보내거나 항적에 저장하지 않습니다. 연습을 일시정지하거나 화면을 닫으면 보정도 멈춥니다. 나침반을 여는 것만으로 항해 기록이 시작되지는 않습니다.",
     "‘항해 기록 시작’을 누르면 경로를 기록합니다. 기록을 끝낼 때까지 화면을 잠그거나 다른 앱으로 이동해도 위치를 계속 받을 수 있습니다.",
     "SailCoach는 학습 진도나 항해 기록을 운영자의 서버에 전송하지 않습니다. 앱에 광고나 제3자 행동 분석 도구를 사용하지 않습니다.",
     "기기의 백업 설정에 따라 앱 데이터가 백업에 포함될 수 있습니다. 기기에서 기록을 지워도 이전 백업에 보관된 사본은 별도로 관리해야 합니다.",
     "학습 진도와 저장한 항해는 직접 지우거나 앱을 삭제할 때까지 기기에 보관합니다. 단순히 홈 화면에서 아이콘을 제거하거나 앱을 정리하면 데이터가 남을 수 있습니다.",
+    "저장한 항해 기록이 손상되면 읽을 수 있는 항해를 복구하기 전에 원본을 기기에 따로 보관합니다. ‘현재 기록 삭제’를 선택하면 원본에서도 해당 항해로 확인되는 부분을 지웁니다. 손상되어 구분할 수 없는 부분은 남을 수 있습니다. ‘모든 기록 삭제’를 선택하면 저장한 항해와 보관한 원본을 모두 지웁니다.",
     "문의 메일과 첨부 자료는 답변 완료 후 30일 이내에 메일함과 휴지통에서 삭제합니다.",
     "이 웹사이트는 GitHub Pages에서 제공합니다. GitHub는 방문자의 로그인 여부와 관계없이 보안을 위해 IP 주소를 기록하고 저장합니다."
   ],
@@ -50,15 +52,15 @@
   ],
   "accentColor": "#0A6B65",
   "icon": "assets/sailcoach-icon.png",
-  "privacyPolicyUpdatedAt": "2026-12-24",
-  "updatedAt": "2026-12-24",
+  "privacyPolicyUpdatedAt": "2026-12-26",
+  "updatedAt": "2026-12-26",
   "sourceFiles": [
     "content/documents.json",
     "content/document-provenance.json",
     "content/SAILCOACH_SOURCES.md",
-    "content/sources/sailcoach/2026-12-24/PrivacyPolicy.json",
-    "content/sources/sailcoach/2026-12-24/support.txt",
-    "content/sources/sailcoach/2026-12-24/privacy.txt"
+    "content/sources/sailcoach/2026-12-26/PrivacyPolicy.json",
+    "content/sources/sailcoach/2026-12-26/support.txt",
+    "content/sources/sailcoach/2026-12-26/privacy.txt"
   ],
   "todos": [
     "앱 출시 후 App Store 공개 URL을 확인해 추가한다.",
