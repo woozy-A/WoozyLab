@@ -21,14 +21,25 @@ export function appCard(app, route, locale, role = '', context = '') {
   return `<article class="app-card theme-${app.slug}"><div class="app-card-top"><img class="app-icon" src="${url(app.icon)}" width="88" height="88" alt="${e(app.name)} ${english ? 'app icon' : '앱 아이콘'}"><span class="platform">${e(app.platform)}</span></div><div class="app-card-heading"><h3>${e(app.name)}</h3>${status ? `<span class="status">${e(status)}</span>` : ''}${teamLabel ? `<span class="status">${e(teamLabel)}</span>` : ''}</div><p class="description"${koreanTarget ? ' lang="ko"' : ''}>${e(summary)}</p><a class="card-action" href="${url(appRoute(app, role, locale))}"${koreanTarget ? ' hreflang="ko"' : ''}>${action}${koreanTarget ? ' · 한국어' : ''}<span aria-hidden="true">↗</span></a></article>`;
 }
 
+function webLabCard(lab, route, locale) {
+  const english = locale === 'en';
+  const name = english ? lab.nameEN : lab.name;
+  return `<a id="web-labs" class="app-card theme-babpick" href="${e(lab.url)}" hreflang="ko" aria-labelledby="web-lab-name web-lab-action">
+    <div class="app-card-top"><img class="app-icon" src="${e(relativeURL(route, lab.icon))}" width="88" height="88" alt=""><span class="platform">Web</span></div>
+    <div class="app-card-heading"><h3 id="web-lab-name">${e(name)}</h3><span class="status">${english ? 'Available' : '출시됨'}</span></div>
+    <p class="description">${e(english ? lab.descriptionEN : lab.description)}</p>
+    <span class="card-action" id="web-lab-action">${english ? 'Open in browser · Korean' : '점심 메뉴 뽑기'}<span aria-hidden="true">↗</span></span>
+  </a>`;
+}
+
 export function homePage(site, apps, route, locale) {
   const english = locale === 'en';
   const copy = site.home[locale];
-  const lab = site.webLab;
-  const url = target => e(relativeURL(route, target));
+  const cards = apps.map(app => appCard(app, route, locale, '', 'home'));
+  // Keep the independent web app in the first row without adding it to the support and privacy hubs.
+  cards.splice(1, 0, webLabCard(site.webLab, route, locale));
   return `<header class="page-heading home-heading"><p class="eyebrow">INDEPENDENT APPS &amp; EXPERIMENTS</p><h1>${copy.title}</h1><p class="intro">${e(copy.intro)}</p></header>
-  <section id="apps" class="catalog-section" aria-labelledby="apps-title"><div class="section-heading section-heading-row"><h2 id="apps-title">Apps</h2><p>${english ? 'Tools for work. Stories for life.' : '일상을 돕는 도구, 일상 밖의 발견.'}</p></div><div class="app-grid">${apps.map(app=>appCard(app, route, locale, '', 'home')).join('')}</div></section>
-  <section id="web-labs" class="web-labs-section" aria-labelledby="web-labs-title"><div class="section-heading section-heading-row"><h2 id="web-labs-title">Web Labs</h2><p>${english ? 'Small experiments. Open right in your browser.' : '설치 없이 바로 써보는 작은 실험.'}</p></div><a class="web-lab-card" href="${e(lab.url)}"><img src="${url(lab.image)}" width="1280" height="720" loading="lazy" alt="${english ? 'Babpick lunch recommendation screen' : '밥픽 웹앱의 점심 추천 화면'}"><div><p class="eyebrow">LUNCH PICKER</p><h3>${e(english ? lab.nameEN : lab.name)}</h3><p>${e(english ? lab.descriptionEN : lab.description)}</p><span class="text-link">${english ? 'Open on the web' : '웹에서 바로 쓰기'} ↗</span></div></a></section>
+  <section id="apps" class="catalog-section" aria-labelledby="apps-title"><div class="section-heading section-heading-row"><h2 id="apps-title">Apps</h2><p>${english ? 'Tools for work. Stories for life.' : '일상을 돕는 도구, 일상 밖의 발견.'}</p></div><div class="app-grid">${cards.join('')}</div></section>
   ${researchCard(site.research, route, locale)}
   <section id="contact" class="contact-section" aria-labelledby="contact-title"><div><p class="eyebrow">LET’S TALK</p><h2 id="contact-title">${english ? 'A question or an idea?' : '궁금한 점이나 아이디어가 있나요?'}</h2><p>${english ? 'For app-specific help, please use the Support page.' : '앱 사용 문의는 Support에서 해당 앱을 선택해 주세요.'}</p></div><a href="mailto:${e(site.contactEmail)}">${e(site.contactEmail)} ↗</a></section>`;
 }

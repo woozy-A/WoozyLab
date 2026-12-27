@@ -1,3 +1,10 @@
+# 2026-12-27 밥픽 웹앱 바로가기
+
+- 한국어·영어 홈의 Apps 첫 줄에 밥픽을 배치했다. 기존 `#web-labs`는 카드로 이동하고, 카드 전체가 [밥픽](https://woozy-a.github.io/lunch-picker/)을 연다. 별도 지원·개인정보 페이지는 만들지 않았다.
+- `npm run validate` 86개 테스트 통과. 1320px·390px에서 한영 홈을 확인했고 영문 320px와 키보드 이동 및 실제 추천 화면 로딩도 확인했다. 나머지 43개 HTML은 CSS 버전만 갱신했다.
+
+---
+
 # 2026-12-20 옮겨봄 한국어 사용 안내와 개인정보처리방침
 
 - 앱 소개는 [옮겨봄](omgyeobom/), 스토어용 링크는 [고객지원](https://woozy-a.github.io/WoozyLab/omgyeobom/support/)과 [개인정보처리방침](https://woozy-a.github.io/WoozyLab/omgyeobom/privacy/)이다. 출시 준비 상태로 표시한다. 영어 허브는 한국어 상세로 연결한다.

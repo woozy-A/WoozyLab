@@ -60,6 +60,9 @@ button, a { -webkit-tap-highlight-color: transparent; }
 .description { color: var(--muted); margin: 1rem 0 1.75rem; }
 .card-action { display: flex; justify-content: space-between; gap: 1rem; margin-top: auto; padding-top: 1rem; border-top: 1px solid var(--line); text-decoration: none; font-weight: 650; }
 .card-action:hover { text-decoration: underline; }
+a.app-card { color: var(--text); text-decoration: none; scroll-margin-top: 1.5rem; }
+a.app-card .card-action { color: var(--accent); }
+a.app-card:is(:hover, :focus-visible) .card-action { text-decoration: underline; }
 .web-labs-section { margin-top: 4.5rem; }
 .web-lab-card { display: grid; grid-template-columns: minmax(0, 1.1fr) minmax(0, 1fr); gap: 3rem; color: var(--text); text-decoration: none; align-items: center; }
 .web-lab-card > img { aspect-ratio: 16/9; object-fit: contain; border: 1px solid var(--line); border-radius: 12px; }

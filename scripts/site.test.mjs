@@ -94,8 +94,24 @@ test('Orannamu does not market unavailable public AR or visits',async()=>{
   assert.ok(html.includes('편집 재구성 이미지'));
   assert.ok(html.includes('실제 당시 사진이 아닙니다'));
 });
-test('Old Web Lab and GlassLingo section anchors survive',async()=>{
-  for(const route of ['','en/']) assert.ok((await read(route+'index.html')).includes(site.webLab.url));
+test('Babpick launches directly from one Apps card and keeps the Web Labs anchor',async()=>{
+  for (const route of ['', 'en/']) {
+    const html = await read(route+'index.html');
+    const grid = html.match(/<section id="apps"[^>]*>([\s\S]*?)<\/section>/)?.[1];
+    const card = grid?.match(/<a id="web-labs"[^>]*>[\s\S]*?<\/a>/)?.[0];
+    assert.ok(card?.includes('class="app-card '));
+    assert.equal(site.webLab.url, 'https://woozy-a.github.io/lunch-picker/');
+    assert.ok(card.includes(`href="${site.webLab.url}"`));
+    assert.equal(html.split(site.webLab.url).length, 2);
+    assert.ok(card.includes(`src="${relativeURL(route, site.webLab.icon)}"`));
+    assert.ok(card.includes(route ? site.webLab.nameEN : site.webLab.name));
+    assert.ok(card.includes('class="card-action"'));
+    for (const hub of ['support', 'privacy']) {
+      assert.ok(!(await read(route+hub+'/index.html')).includes(site.webLab.url));
+    }
+  }
+});
+test('GlassLingo section anchors survive',async()=>{
   const html=await read('glasslingo/index.html');
   for(const id of ['glasslingo','support','privacy']) assert.ok(html.includes(`id="${id}"`));
 });

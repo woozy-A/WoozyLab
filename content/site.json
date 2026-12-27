@@ -26,9 +26,9 @@
     "name": "밥픽",
     "nameEN": "Babpick",
     "url": "https://woozy-a.github.io/lunch-picker/",
-    "image": "assets/babpick-preview.jpg",
-    "description": "오늘 상태를 고르면 점심 메뉴를 추천하고, 결정한 메뉴를 점심로그에 남겨주는 웹 도구입니다.",
-    "descriptionEN": "Choose how you feel today, get a lunch suggestion, and save your final choice to a simple lunch log."
+    "icon": "assets/babpick-icon.svg",
+    "description": "오늘 점심 뭐 먹지? 입맛과 예산에 맞는 메뉴를 뽑고, 근처 식당을 찾아보세요. 고른 메뉴는 점심 기록에 남길 수 있어요.",
+    "descriptionEN": "Not sure what to have for lunch? Pick a meal that fits your mood and budget, find a place nearby, and save your choice to your lunch log."
   },
   "research": {
     "name": "TrafficLab",

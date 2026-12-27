@@ -1,5 +1,6 @@
 /* 앱의 개성만 이 파일에서 바꾼다. 메뉴, 본문 폭, 버튼 동작은 공통 스타일을 따른다. */
 .theme-keypic { --accent:#0066cc; --soft:#eaf3ff; }
+.theme-babpick { --accent:#bf4020; --soft:#fdefe9; }
 .theme-glasslingo { --accent:#006e69; --soft:#e7f3f2; }
 .theme-orannamu { --accent:#304b3d; --soft:#edf1e9; }
 .theme-orannamu .product-hero h1 { max-width: 11em; }
@@ -26,6 +27,7 @@ body.theme-sailcoach { --text:#102832; --muted:#495e65; --bg:#f5f6f3; --line:#d6
   .theme-ditdash { --accent:#afc4ff; --soft:#243b6b; }
   .theme-jongissok { --accent:#5ee2c8; --soft:#193d39; }
   .theme-keypic { --accent:#96c3ff; --soft:#20364e; }
+  .theme-babpick { --accent:#ffad91; --soft:#49291e; }
   .theme-glasslingo { --accent:#83d7ce; --soft:#1d3836; }
   .theme-orannamu { --accent:#a9c8ad; --soft:#25382d; }
 }
