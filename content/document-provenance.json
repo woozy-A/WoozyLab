@@ -190,17 +190,17 @@
   },
   {
     "route": "omgyeobom/support/",
-    "source": "OmgyeoBom 1.0 support and privacy materials, operator-confirmed email handling and GitHub Pages hosting, 2026-12-20. See content/OMGYEOBOM_SOURCES.md.",
-    "sourceFile": "content/sources/omgyeobom/2026-12-20/support.txt",
-    "sourceSHA256": "239af153a4698810d300194c3e0b4f782b9ff764692e0746602820aab844974b",
-    "bodySHA256": "9d7ec297f386694e650dbb44d8e4c07bcd14c40a2283407446be6c028e1319c4"
+    "source": "OmgyeoBom 1.0 support and privacy materials, 2026-12-27. Operator-confirmed email handling and GitHub Pages hosting retained from 2026-12-20. See content/OMGYEOBOM_SOURCES.md.",
+    "sourceFile": "content/sources/omgyeobom/2026-12-27/support.txt",
+    "sourceSHA256": "13d59c31c0467da2d8d02d7d5f7d3f8a2fb845928c624c9f7f5ab6f9b478ae0c",
+    "bodySHA256": "a9701e04754a54ec61ae1c775a589a00e0b799862ab400173304bea6c3a5cb58"
   },
   {
     "route": "omgyeobom/privacy/",
-    "source": "OmgyeoBom 1.0 support and privacy materials, operator-confirmed email handling and GitHub Pages hosting, 2026-12-20. See content/OMGYEOBOM_SOURCES.md.",
-    "sourceFile": "content/sources/omgyeobom/2026-12-20/privacy.txt",
-    "sourceSHA256": "28d69abd440e88d6b92e9df977739d84f710fb23b6ca76ef659e5d13efa24160",
-    "bodySHA256": "e507b58cee09bbec2b185244d2975004b1e60e7bc9255a50c8cc19c0805d9a06"
+    "source": "OmgyeoBom 1.0 support and privacy materials, 2026-12-27. Operator-confirmed email handling and GitHub Pages hosting retained from 2026-12-20. See content/OMGYEOBOM_SOURCES.md.",
+    "sourceFile": "content/sources/omgyeobom/2026-12-27/privacy.txt",
+    "sourceSHA256": "b9e11fcd1e344d886d7aeeeedb687088a9dbe4c7227865fcc4c53d96288bc5ab",
+    "bodySHA256": "0da19d63d48e19749a57c9e00c21ae75b85ae4c3b9d2e27681e5e02220d23d54"
   },
   {
     "route": "sailcoach/support/",
