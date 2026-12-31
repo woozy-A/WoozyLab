@@ -216,3 +216,22 @@ test('SneakerNeeds uses the three launch screenshots with accessible description
     assert.ok(product.includes('alt="'+shot.alt));
   }
 });
+
+test('Peeki links both language hubs to its Korean app, support and privacy pages', async()=>{
+  const app = apps.find(a=>a.slug==='peeki');
+  assert.ok(app.screenshots.length > 0);
+  for (const role of ['', 'support/', 'privacy/']) {
+    const route = 'peeki/'+role;
+    const ko = await read(role+'index.html');
+    const en = await read('en/'+role+'index.html');
+    assert.ok(ko.includes('href="'+relativeURL(role,route)+'"'));
+    assert.ok(en.includes('href="'+relativeURL('en/'+role,route)+'" hreflang="ko"'));
+    const page = await read(route+'index.html');
+    assert.ok(page.includes('href="'+relativeURL(route,'peeki/privacy/')+'"'));
+    assert.ok(page.includes('href="'+relativeURL(route,'peeki/support/')+'"'));
+    if (role) {
+      assert.ok(provenance.some(record=>record.route===route && record.sourceFile));
+      assert.ok(documents[route].body.includes('mailto:'+app.supportEmail));
+    }
+  }
+});

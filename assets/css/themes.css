@@ -26,7 +26,15 @@ body.theme-sailcoach { --text:#102832; --muted:#495e65; --bg:#f5f6f3; --line:#d6
 .theme-sneakerneeds .sneaker-screens figure { margin: 0; max-width: 100%; text-align: center; }
 .theme-sneakerneeds .sneaker-screens a { display: block; margin: 0 auto 1rem; max-width: 240px; border-radius: 26px; overflow: hidden; }
 .theme-sneakerneeds .sneaker-screens figcaption { color: var(--text); font-weight: 600; word-break: keep-all; }
+.theme-peeki { --accent:#bc2046; --soft:#ffe8ef; }
+body.theme-peeki { --text:#332228; --muted:#674f58; --bg:#fff9f5; --line:#ead9dc; }
+.theme-peeki .product-hero h1 { text-wrap: balance; }
+.theme-peeki .intro, .theme-peeki .feature p, .theme-peeki .document-body p { word-break: keep-all; overflow-wrap: anywhere; }
+.theme-peeki .document-body nav { display: flex; flex-wrap: wrap; gap: .5rem 1.2rem; margin-block: 1.2rem; }
+.theme-peeki .document-body section { scroll-margin-block-start: 1.5rem; }
 @media (prefers-color-scheme: dark) {
+  .theme-peeki { --accent:#ff9fb5; --soft:#4a2533; }
+  body.theme-peeki { --text:#fff3f6; --muted:#d9bbc4; --bg:#21171c; --surface:#302129; --line:#563941; }
   .theme-sneakerneeds { --accent:#ff9a90; --soft:#3c2922; }
   .theme-sailcoach { --accent:#77d8cb; --soft:#1a3c40; }
   body.theme-sailcoach { --text:#f1f8f7; --muted:#b6caca; --bg:#102028; --surface:#172c34; --line:#3c525a; }

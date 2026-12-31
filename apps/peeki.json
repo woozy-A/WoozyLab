@@ -1,0 +1,68 @@
+{
+  "$schema": "../schema/app.schema.json",
+  "slug": "peeki",
+  "name": "Peeki",
+  "status": "출시 준비",
+  "platform": "iPhone · iPad",
+  "tagline": "눈이 마주치면, 찰칵!",
+  "summary": "강아지가 카메라를 보는 순간 Peeki가 자동으로 사진을 찍어요. 마음에 드는 한 컷이나 네 컷을 골라 스티커 사진으로 꾸며 보세요.",
+  "appStoreURL": null,
+  "supportEmail": "ycw012@naver.com",
+  "marketingURL": "https://woozy-a.github.io/WoozyLab/peeki/",
+  "supportURL": "https://woozy-a.github.io/WoozyLab/peeki/support/",
+  "privacyURL": "https://woozy-a.github.io/WoozyLab/peeki/privacy/",
+  "permissions": [
+    {
+      "name": "카메라",
+      "purpose": "카메라는 화면에 보이는 강아지를 찾고 자동 또는 수동으로 사진을 찍을 때 사용해요.",
+      "required": false
+    },
+    {
+      "name": "사진 추가",
+      "purpose": "사진 추가 권한은 ‘사진 저장’을 누른 완성본을 기기의 사진 앱에 저장할 때 사용해요.",
+      "required": false
+    }
+  ],
+  "privacyFacts": [
+    "Peeki는 가입 없이 사용할 수 있으며 광고, 사용자 추적, 외부 이용 분석 도구를 사용하지 않습니다.",
+    "강아지의 얼굴 방향과 선명도 판정, 스티커 제작은 기기에서 처리하며 촬영 사진이나 점수를 Woozy에게 자동으로 보내지 않습니다.",
+    "저장한 완성본은 사진 앱과 Peeki의 ‘내 앨범’에 각각 보관되며 한쪽을 삭제해도 다른 쪽은 남습니다.",
+    "사진 첨부는 기본으로 꺼져 있습니다. 직접 첨부를 켠 경우에만 현재 완성본 한 장을 메시지에 넣습니다.",
+    "Woozy가 네이버 메일에서 직접 관리하며 따로 전달하거나 보관하지 않습니다. 문의가 끝난 후 30일 안에 메일과 첨부 사진을 삭제합니다."
+  ],
+  "features": [
+    {
+      "title": "강아지를 기다리는 카메라",
+      "description": "발바닥 버튼을 누르고 강아지를 불러 보세요. 촬영 직전과 직후의 사진을 비교해 얼굴이 정면에 가깝고 선명한 한 장을 골라 줘요."
+    },
+    {
+      "title": "오늘의 한 컷, 함께한 네 컷",
+      "description": "한 장을 크게 남기거나, 최대 여섯 장 중 네 장을 골라 보세요. 꾸미는 중에도 사진 순서를 바꿀 수 있어요."
+    },
+    {
+      "title": "우리 강아지만의 스티커 사진",
+      "description": "여섯 가지 테마 중 하나를 고르고 이름과 날짜를 넣어 보세요. 왕관이나 안경 스티커를 붙인 뒤 완성한 사진을 저장할 수 있어요."
+    }
+  ],
+  "screenshots": [
+    {
+      "path": "assets/screenshots/peeki/preview.png",
+      "alt": "강아지 예시 사진을 보고 한 컷 찍기와 네 컷 찍기를 선택할 수 있는 Peeki 홈 화면"
+    }
+  ],
+  "accentColor": "#BC2046",
+  "icon": "assets/peeki-icon.png",
+  "privacyPolicyUpdatedAt": "2026-12-31",
+  "updatedAt": "2026-12-31",
+  "sourceFiles": [
+    "content/documents.json",
+    "content/document-provenance.json",
+    "content/PEEKI_SOURCES.md",
+    "content/sources/peeki/2026-12-31/support.txt",
+    "content/sources/peeki/2026-12-31/privacy.txt"
+  ],
+  "todos": [
+    "앱 출시 후 App Store 공개 URL을 확인해 추가한다.",
+    "영어 상세 페이지는 번역을 검토한 뒤 추가한다."
+  ]
+}

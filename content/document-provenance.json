@@ -236,5 +236,21 @@
     "sourceFile": "content/sources/sneakerneeds/2026-12-31/privacy-en.txt",
     "sourceSHA256": "764d3a8549272a42012bc36989d60f8a069d5e1f0173d852fe7802d836e122c0",
     "bodySHA256": "d8757ff1522a3a7e860779862cfb40e8504644e548864f11d1e54956435eb3f1"
+  },
+  {
+    "route": "peeki/support/",
+    "source": "Peeki 1.0, 2026-12-31. See content/PEEKI_SOURCES.md.",
+    "sourceFile": "content/sources/peeki/2026-12-31/support.txt",
+    "sourceSHA256": "12b34626c41b39905ca50401337cb5f59733d658af95bcc054eb776131ddc159",
+    "bodySHA256": "d0944099514cb45c725e9d7a45e6bfd664ca735633c8e2d51cf2fc095d2919a0",
+    "importedAt": "2026-12-31"
+  },
+  {
+    "route": "peeki/privacy/",
+    "source": "Peeki 1.0, 2026-12-31. See content/PEEKI_SOURCES.md.",
+    "sourceFile": "content/sources/peeki/2026-12-31/privacy.txt",
+    "sourceSHA256": "995568a184a3691c23bda87ad5e5ea986d7f4443e321a2acdf9784eac099fef2",
+    "bodySHA256": "b3000760da90c88af6b5561ed03fd9c0194ea93bd0975dc25b0772f63c615285",
+    "importedAt": "2026-12-31"
   }
 ]

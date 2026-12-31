@@ -1,3 +1,11 @@
+# 2026-12-31 Peeki 외부 테스트 준비
+
+- [Peeki 소개](peeki/), [고객지원](https://woozy-a.github.io/WoozyLab/peeki/support/), [개인정보 처리방침](https://woozy-a.github.io/WoozyLab/peeki/privacy/)을 한국어로 추가했다. 한영 허브에서 모두 연결한다. 상태는 출시 준비이며 App Store 링크는 비워 두었다.
+- [공개 자료 근거](content/PEEKI_SOURCES.md)에 홈 화면, 선택 첨부 및 문의 종료 후 30일 이내 삭제 기준을 기록했다. 사진 앱과 Peeki 앨범의 별도 삭제, 기기 안에서의 스티커 처리, TestFlight와 웹사이트의 처리 주체를 구분했다.
+- 106개 검사 통과. 390px와 1498px에서 새 페이지 세 개와 한영 허브 여섯 곳을 확인했다. 기존 세부 페이지 44개는 CSS 캐시 버전만 변경됐다.
+
+---
+
 # 2026-12-27 밥픽 웹앱 바로가기
 
 - 한국어·영어 홈의 Apps 첫 줄에 밥픽을 배치했다. 기존 `#web-labs`는 카드로 이동하고, 카드 전체가 [밥픽](https://woozy-a.github.io/lunch-picker/)을 연다. 별도 지원·개인정보 페이지는 만들지 않았다.
