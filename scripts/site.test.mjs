@@ -164,3 +164,35 @@ test('TrafficLab is a local research project with a Korean introduction only', a
   assert.ok((await read('index.html')).includes('href="./trafficlab/"'));
   assert.ok((await read('en/index.html')).includes('href="../trafficlab/" hreflang="ko"'));
 });
+
+test('SneakerNeeds keeps both published privacy addresses and the Korean policy text',async()=>{
+  const doc = documents['sneakerneeds/privacy/'];
+  assert.deepEqual(doc.previousRoutes, ['skeuniz/privacy/']);
+  for (const route of ['sneakerneeds/privacy/', ...doc.previousRoutes]) {
+    const html = await read(route+'index.html');
+    assert.ok(html.includes(doc.body));
+    assert.ok(html.includes('rel="canonical" href="https://woozy-a.github.io/WoozyLab/sneakerneeds/privacy/"'));
+    assert.ok(html.includes('href="'+relativeURL(route,'sneakerneeds/support/')+'"'));
+  }
+});
+test('SneakerNeeds routes to Korean help and only describes available launch features',async()=>{
+  for (const role of ['', 'support/', 'privacy/']) {
+    const html = await read('en/'+role+'index.html');
+    assert.ok(html.includes('sneakerneeds/'+role+'" hreflang="ko"'));
+  }
+  const product = await read('sneakerneeds/index.html');
+  assert.ok(!product.includes('WITNESS THE TIME'));
+  assert.ok(product.includes('별칭'));
+  const support = await read('sneakerneeds/support/index.html');
+  for (const label of ['컬렉션에 추가','지우개 · 복원','위치 변경','기본 사이즈 · 보관 위치','컬렉션 백업']) assert.ok(support.includes(label));
+});
+
+test('SneakerNeeds uses the three launch screenshots with accessible descriptions',async()=>{
+  const app = apps.find(a=>a.slug==='sneakerneeds');
+  const product = await read('sneakerneeds/index.html');
+  assert.equal(app.screenshots.length, 3);
+  for (const shot of app.screenshots) {
+    assert.ok(product.includes('src="../'+shot.path+'"'));
+    assert.ok(product.includes('alt="'+shot.alt));
+  }
+});

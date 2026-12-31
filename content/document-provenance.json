@@ -215,5 +215,12 @@
     "sourceFile": "content/sources/sailcoach/2026-12-27/privacy.txt",
     "sourceSHA256": "ec38da597f20ef0a2e95480f1e0fe42cfa263d819dd19d441164f98d86d01da5",
     "bodySHA256": "ab2eb8720079025b5d69485df55beabc07da40c4bd789bd5fec8620a5b0252b3"
+  },
+  {
+    "route": "sneakerneeds/support/",
+    "source": "SneakerNeeds iOS app 00e1b5b and published privacy policy, 2026-12-31. See content/SNEAKERNEEDS_SOURCES.md.",
+    "sourceFile": "content/sources/sneakerneeds/2026-12-31/support.txt",
+    "sourceSHA256": "9d7aff39227d31aa71641d9fc599f88038c3b2bc25f822d14190a44d04fc492b",
+    "bodySHA256": "38e45578da01e1523658cd5d63ab5b0abc5820d1a07f5ebbc1f49ff2a1dec43c"
   }
 ]

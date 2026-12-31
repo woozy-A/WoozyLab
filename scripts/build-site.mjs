@@ -36,7 +36,9 @@ for (const locale of ['ko','en']) {
       const docRoute = route+role+'/';
       const doc = docs[docRoute];
       if (!doc) throw new Error(`Missing reviewed document: ${docRoute}`);
-      add(docRoute,{locale,app,role,title:doc.title,description:doc.title,content:documentPage(app,doc,role,locale)});
+      const props = {locale,app,role,title:doc.title,description:doc.title,content:documentPage(app,doc,role,locale)};
+      add(docRoute, props);
+      for (const previous of doc.previousRoutes ?? []) add(previous, {...props, canonicalRoute: docRoute});
     }
   }
 }
