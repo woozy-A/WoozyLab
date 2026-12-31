@@ -164,6 +164,13 @@
         "summary": {
           "$ref": "#/$defs/nonEmptyString"
         },
+        "screenshots": {
+          "type": "array",
+          "minItems": 1,
+          "items": {
+            "$ref": "#/$defs/screenshot"
+          }
+        },
         "features": {
           "type": "array",
           "minItems": 1,

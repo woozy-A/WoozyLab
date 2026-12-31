@@ -27,7 +27,7 @@ export function layout({route, canonicalRoute = route, locale = 'ko', title, des
   const base = english ? 'en/' : '';
   const url = target => escapeHTML(relativeURL(route, target));
   const link = (target, text, extra = '') => `<a href="${url(target)}"${target === route ? ' aria-current="page"' : ''}${extra}>${text}</a>`;
-  const alternate = english ? route.replace(/^en\//, '') : `en/${route}`;
+  const alternate = english ? canonicalRoute.replace(/^en\//, '') : `en/${canonicalRoute}`;
   const language = hasAlternate ? link(alternate, english ? '한국어' : 'English', ` lang="${english ? 'ko' : 'en'}" hreflang="${english ? 'ko' : 'en'}"`) : '';
   const contact = app?.supportEmail ?? site.contactEmail;
   const supportLabel = english ? 'Support' : '고객지원';

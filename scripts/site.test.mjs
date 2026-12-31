@@ -13,7 +13,7 @@ const apps = await Promise.all((await readdir(path.join(root,'apps'))).filter(f=
 const site = await json('content/site.json');
 const documents = await json('content/documents.json');
 const provenance = await json('content/document-provenance.json');
-const routes = ['', 'trafficlab/', 'support/', 'privacy/', 'en/', 'en/support/', 'en/privacy/', ...apps.flatMap(a=>['','support/','privacy/'].map(role=>a.slug+'/'+role)), 'en/keypic/','en/keypic/support/','en/keypic/privacy/','en/glasslingo/','en/glasslingo/support/','en/glasslingo/privacy/'];
+const routes = ['', 'trafficlab/', 'support/', 'privacy/', 'en/', 'en/support/', 'en/privacy/', ...apps.flatMap(a=>['','support/','privacy/'].map(role=>a.slug+'/'+role)), 'en/keypic/','en/keypic/support/','en/keypic/privacy/','en/glasslingo/','en/glasslingo/support/','en/glasslingo/privacy/','en/sneakerneeds/','en/sneakerneeds/support/','en/sneakerneeds/privacy/'];
 
 test('Relative paths preserve local previews, nested URLs and anchors',()=>{
   assert.equal(relativeURL('', 'keypic/'), './keypic/');
@@ -175,11 +175,31 @@ test('SneakerNeeds keeps both published privacy addresses and the Korean policy 
     assert.ok(html.includes('href="'+relativeURL(route,'sneakerneeds/support/')+'"'));
   }
 });
-test('SneakerNeeds routes to Korean help and only describes available launch features',async()=>{
+test('SneakerNeeds has bilingual product, support and privacy links including the previous policy URL',async()=>{
   for (const role of ['', 'support/', 'privacy/']) {
-    const html = await read('en/'+role+'index.html');
-    assert.ok(html.includes('sneakerneeds/'+role+'" hreflang="ko"'));
+    const hub = 'en/'+role;
+    const ko = 'sneakerneeds/'+role;
+    const en = 'en/'+ko;
+    const hubHTML = await read(hub+'index.html');
+    const translated = await read(en+'index.html');
+    assert.ok(hubHTML.includes('href="'+relativeURL(hub,en)+'"'));
+    assert.ok(hubHTML.includes('<h3>SneakerNeeds</h3>'));
+    assert.ok(translated.includes('href="'+relativeURL(en,ko)+'" lang="ko" hreflang="ko"'));
+    assert.ok((await read(ko+'index.html')).includes('href="'+relativeURL(ko,en)+'" lang="en" hreflang="en"'));
+    assert.ok(translated.includes('mailto:ycw012@naver.com'));
+    assert.doesNotMatch(translated.replaceAll('한국어',''),/[가-힣]|apps[.]apple[.]com/);
   }
+  const legacy = 'skeuniz/privacy/';
+  assert.ok((await read(legacy+'index.html')).includes('href="'+relativeURL(legacy,'en/sneakerneeds/privacy/')+'"'));
+  const enProduct = await read('en/sneakerneeds/index.html');
+  const app = apps.find(a=>a.slug==='sneakerneeds');
+  assert.equal(app.english.screenshots.length,3);
+  for (const shot of app.english.screenshots) {
+    assert.ok(enProduct.includes('src="../../'+shot.path+'"'));
+    assert.ok(enProduct.includes('alt="'+shot.alt));
+  }
+  const enSupport = await read('en/sneakerneeds/support/index.html');
+  for (const label of ['Add to collection','Erase &amp; restore','Move','Size &amp; locations','Collection backup']) assert.ok(enSupport.includes(label));
   const product = await read('sneakerneeds/index.html');
   assert.ok(!product.includes('WITNESS THE TIME'));
   assert.ok(product.includes('별칭'));

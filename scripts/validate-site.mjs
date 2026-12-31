@@ -185,7 +185,7 @@ async function validateAppData(file) {
     errors.push(`${display(file)}: 파일 이름과 slug가 다릅니다.`);
   }
 
-  for (const asset of [app.icon, ...app.screenshots.map((screenshot) => screenshot.path)]) {
+  for (const asset of [app.icon, ...app.screenshots.map((screenshot) => screenshot.path), ...(app.english?.screenshots ?? []).map((screenshot) => screenshot.path)]) {
     checkedReferences += 1;
     const target = imageAssetTarget(asset);
     if (!target) {
@@ -344,7 +344,10 @@ const localizedPagePairs = [
   ["keypic/privacy/index.html", "en/keypic/privacy/index.html"],
   ["glasslingo/index.html", "en/glasslingo/index.html"],
   ["glasslingo/support/index.html", "en/glasslingo/support/index.html"],
-  ["glasslingo/privacy/index.html", "en/glasslingo/privacy/index.html"]
+  ["glasslingo/privacy/index.html", "en/glasslingo/privacy/index.html"],
+  ["sneakerneeds/index.html", "en/sneakerneeds/index.html"],
+  ["sneakerneeds/support/index.html", "en/sneakerneeds/support/index.html"],
+  ["sneakerneeds/privacy/index.html", "en/sneakerneeds/privacy/index.html"]
 ];
 
 for (const [koreanPath, englishPath] of localizedPagePairs) {

@@ -222,5 +222,19 @@
     "sourceFile": "content/sources/sneakerneeds/2026-12-31/support.txt",
     "sourceSHA256": "9d7aff39227d31aa71641d9fc599f88038c3b2bc25f822d14190a44d04fc492b",
     "bodySHA256": "38e45578da01e1523658cd5d63ab5b0abc5820d1a07f5ebbc1f49ff2a1dec43c"
+  },
+  {
+    "route": "en/sneakerneeds/support/",
+    "source": "SneakerNeeds iOS 5b34c91, English support draft and verified English app screens. See content/SNEAKERNEEDS_SOURCES.md.",
+    "sourceFile": "content/sources/sneakerneeds/2026-12-31/support-en.txt",
+    "sourceSHA256": "c4c89d9b36ed97b4390e0eed534cbce7d72d7dcb2b4e57d90da4869f85f81725",
+    "bodySHA256": "ac8ff724c6f08f6ed3fd0fd754999b1da376d025428da101619704c5578abe87"
+  },
+  {
+    "route": "en/sneakerneeds/privacy/",
+    "source": "SneakerNeeds iOS 5b34c91, Resources/SneakerNeedsPrivacy-en.txt. See content/SNEAKERNEEDS_SOURCES.md.",
+    "sourceFile": "content/sources/sneakerneeds/2026-12-31/privacy-en.txt",
+    "sourceSHA256": "764d3a8549272a42012bc36989d60f8a069d5e1f0173d852fe7802d836e122c0",
+    "bodySHA256": "d8757ff1522a3a7e860779862cfb40e8504644e548864f11d1e54956435eb3f1"
   }
 ]

@@ -1,0 +1,27 @@
+SneakerNeeds Privacy Policy
+Effective December 31, 2026
+
+Information stored on your device
+You can use SneakerNeeds without an account. Shoe photos and edited images, brands, shoe names, sizes, storage locations, purchase details, notes, your wishlist and settings are stored on your device. Managing your collection does not send these records to a WoozyLab server. We do not use advertising, behavioral analytics or tracking SDKs.
+
+Photos and camera
+A photo is required to add a new pair. You can take one or choose one from your library. The app asks for camera access when you choose to take a photo. If you decline, you can still choose a photo from your library. The app imports only the photos you select. You can change camera access in iOS Settings.
+
+On-device processing
+Background removal, erasing and restoring parts of a photo, color analysis, pixel art and visual model suggestions run on your device. Suggestions compare features of your shoe photo with data included in the app. Neither the photo nor those features are sent to external search services during this process.
+
+Sharing and backups
+When you choose “Share photo for search,” you can send the cover image to an app or service you select in the share sheet. Saving a pair does not automatically share its photo.
+Collection backups include pairs you added and their photos. They exclude your wishlist and preferences. CSV exports include details such as notes and storage locations, but no photos. Files are saved where you choose. External apps and cloud services have their own privacy policies. Device backups follow your system settings.
+
+Support and catalog requests
+When you send an email, WoozyLab uses your email address and message to respond to your inquiry or review your catalog request. The request can include brand, model, category, color, style code and a product link you enter. Photos, storage location, purchase history and notes are not attached automatically. Check for personal nicknames or other personal information before sending.
+“Open in email app” opens a draft. “Copy request” copies the subject and message to the clipboard. WoozyLab only receives your email if you send it. Reviewed product details may be published in the catalog. Your email address and original message are not published.
+
+Retention and deletion
+You can edit or delete collection and wishlist records on your device. Deleting the app removes its local data. Manage your original photos, exports and device backups separately. WoozyLab cannot view or remotely delete records stored on your device.
+WoozyLab keeps the sender’s address and original message only as long as needed to respond or review the request. We delete them from mailboxes we manage as soon as we no longer need them, no later than 30 days after processing is complete. Published product details may remain in the catalog after the email is deleted.
+
+Privacy questions and your rights
+WoozyLab · ycw012@naver.com
+Contact us at the address above to request access to, correction or deletion of personal information sent by email, to restrict processing, or to withdraw consent. You do not need to attach shoe photos or backup files.

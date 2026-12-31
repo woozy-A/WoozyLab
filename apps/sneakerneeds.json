@@ -62,9 +62,45 @@
     "content/document-provenance.json",
     "content/SNEAKERNEEDS_SOURCES.md",
     "content/sources/sneakerneeds/2026-12-31/support.txt",
-    "content/sources/sneakerneeds/2026-12-31/privacy.txt"
+    "content/sources/sneakerneeds/2026-12-31/privacy.txt",
+    "content/sources/sneakerneeds/2026-12-31/support-en.txt",
+    "content/sources/sneakerneeds/2026-12-31/privacy-en.txt"
   ],
   "todos": [
     "앱 출시 후 App Store 공개 URL을 확인해 추가한다."
-  ]
+  ],
+  "nameEN": "SneakerNeeds",
+  "english": {
+    "status": "Coming soon · Free",
+    "tagline": "Where did I put those sneakers?",
+    "summary": "Find each pair by its photo and see where you put it. Watch your shelves fill up with pixel art as you add shoes. No account required. For iOS 17 and iPadOS 17 or later.",
+    "features": [
+      {
+        "title": "Start with a photo",
+        "description": "Take a picture, add the brand and choose a spot. A nickname like “Weekend runners” is enough."
+      },
+      {
+        "title": "Fill your pixel room",
+        "description": "Turn your cutouts into pixel art for the shelves. Open Collection to see the photos you took."
+      },
+      {
+        "title": "Find the right pair",
+        "description": "Keep two pairs of the same model in different places? Check the location under each photo. Tap Move when you put a pair somewhere new."
+      }
+    ],
+    "screenshots": [
+      {
+        "path": "assets/screenshots/sneakerneeds/en-welcome.png",
+        "alt": "SneakerNeeds setup with a sample pixel room and three steps for adding and finding shoes"
+      },
+      {
+        "path": "assets/screenshots/sneakerneeds/en-collection.png",
+        "alt": "Collection showing shoe photos with storage locations including Entryway and Closet"
+      },
+      {
+        "path": "assets/screenshots/sneakerneeds/en-detail.png",
+        "alt": "Shoe details showing Entryway as the storage location beside the Move button"
+      }
+    ]
+  }
 }

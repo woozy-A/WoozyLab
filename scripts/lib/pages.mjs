@@ -57,17 +57,20 @@ export function productPage(app, route, locale) {
   const copy = english ? {...app, ...(app.english ?? englishKeyPic)} : app;
   const url = target => e(relativeURL(route,target));
   if (app.slug === 'sailcoach' && !english) return sailCoachProduct(app, url);
-  const shots = app.screenshots;
-  const shotSize = app.slug === 'sneakerneeds' ? 'width="1320" height="2868"' : 'width="1260" height="2736"';
-  const visual = shots.length ? `<figure class="product-preview"><img src="${url(shots[0].path)}" ${shotSize} alt="${e(shots[0].alt)}"><figcaption>출시 준비 중인 앱 화면</figcaption></figure>` : `<div class="product-symbol"><img src="${url(app.icon)}" width="240" height="240" alt="${e(app.name)} ${english ? 'app icon' : '앱 아이콘'}"></div>`;
-  const featureHeading = app.slug === 'sneakerneeds' ? '등록하고, 모으고, 다시 찾기.' : app.slug === 'beyondthebricks'
+  const shots = copy.screenshots;
+  const shoeCaptions = english
+    ? ['See the storage location under each photo.', 'Tap Move when you put a pair somewhere new.']
+    : ['컬렉션에서 사진과 위치를 함께 확인해요.', '보관 장소가 바뀌면 위치만 수정해요.'];
+  const shotSize = app.slug === 'sneakerneeds' && !english ? 'width="1320" height="2868"' : 'width="1260" height="2736"';
+  const visual = shots.length ? `<figure class="product-preview"><img src="${url(shots[0].path)}" ${shotSize} alt="${e(shots[0].alt)}"><figcaption>${english ? 'Preview with a sample collection' : '출시 준비 중인 앱 화면'}</figcaption></figure>` : `<div class="product-symbol"><img src="${url(app.icon)}" width="240" height="240" alt="${e(app.name)} ${english ? 'app icon' : '앱 아이콘'}"></div>`;
+  const featureHeading = app.slug === 'sneakerneeds' ? (english ? 'From a photo to your shelf.' : '등록하고, 모으고, 다시 찾기.') : app.slug === 'beyondthebricks'
     ? (english ? 'An adventure that starts from your finished set.' : '완성한 세트에서 시작하는 탐험.')
     : english ? 'Made for your everyday workflow.' : app.slug === 'orannamu' ? '오래된 나무를 만나는 세 가지 방법.' : '필요한 순간에, 필요한 만큼.';
   const teamDescription = app.teamProject?.description?.[locale];
   const independenceNotice = app.independentFanNotice?.[locale];
   const productSections = [
     teamDescription ? `<section class="features-section" aria-labelledby="team-project-title"><div class="section-heading"><h2 id="team-project-title">${english ? 'Meet the team' : '만든 사람들'}</h2></div><p>${e(teamDescription)}</p></section>` : '',
-    app.slug === 'sneakerneeds' && shots.length > 1 ? `<section class="sneaker-screens" aria-label="신발을 찾는 순서">${shots.slice(1).map((shot,i)=>`<figure><a href="${url(shot.path)}"><img loading="lazy" ${shotSize} src="${url(shot.path)}" alt="${e(shot.alt)} 원본 보기"></a><figcaption>${i === 0 ? '컬렉션에서 사진과 위치를 함께 확인해요.' : '보관 장소가 바뀌면 위치만 수정해요.'}</figcaption></figure>`).join('')}</section>` : '',
+    app.slug === 'sneakerneeds' && shots.length > 1 ? `<section class="sneaker-screens" aria-label="${english ? 'Find a pair and change its location' : '신발을 찾는 순서'}">${shots.slice(1).map((shot,i)=>`<figure><a href="${url(shot.path)}"><img loading="lazy" ${shotSize} src="${url(shot.path)}" alt="${e(shot.alt)} ${english ? 'View full size' : '원본 보기'}"></a><figcaption>${e(shoeCaptions[i])}</figcaption></figure>`).join('')}</section>` : '',
     app.slug === 'orannamu' && shots.length > 1 ? `<section class="story-feature"><figure><img src="${url(shots[1].path)}" width="1260" height="2736" loading="lazy" alt="${e(shots[1].alt)}"></figure><div><p class="eyebrow">WITNESS THE TIME</p><h2>같은 나무 곁에서,<br>다른 시간을 만납니다.</h2><p>나무가 바라본 장소는 어떻게 달라졌을까요? 시대별 장면을 따라가며 오늘의 풍경과 지난 시간을 연결합니다.</p><p class="notice">과거 장면은 편집 재구성 이미지이며 실제 당시 사진이 아닙니다.</p></div></section>` : '',
     independenceNotice ? `<section class="features-section" aria-labelledby="independent-fan-title"><div class="section-heading"><h2 id="independent-fan-title">${english ? 'Independent fan-made app' : '독립 팬 제작 앱'}</h2></div><p>${e(independenceNotice)}</p></section>` : ''
   ].filter(Boolean);

@@ -1,0 +1,24 @@
+## How do I add my first pair?
+In Collection, tap Add a pair. If you’ve already added shoes, tap Add. Tap Add photo to choose a picture from your library or Camera to take one.
+Enter a brand, a shoe name and a storage location. A nickname like “Red highs” works if you don’t know the exact model. Tap Add to collection.
+
+## Can I add a photo without camera access?
+Yes. Tap Add photo to choose a picture from your library. You can change camera access in Settings on your iPhone or iPad.
+
+## What if the cutout is missing part of the shoe?
+Tap Erase & restore below the photo. Use Erase to remove leftover background and Restore to brush missing parts back in. If the original is unavailable, you can only restore areas erased during the current edit.
+
+## How do I change where a pair is stored?
+Open the pair in Collection and tap Move. Enter the new location or pick one you’ve saved.
+To save your usual size and frequently used locations, go to Settings and open Size & locations.
+
+## Which size and currency should I choose?
+Use the size printed on the shoe. Choose US men’s, US women’s, UK, EU or millimeters. You can leave the size blank or change it for each pair.
+Under More details, open Purchase. Choose the currency on your receipt and enter the price without thousands separators. Insights shows a separate total for each currency.
+
+## How do I transfer my collection to another device?
+On your original device, open Settings and tap Export under Collection backup. Save the file somewhere you can access on the new device. There, open the same section and tap Import. Review which records will be replaced before you confirm.
+Check that your photos and records are on the new device before deleting the original app. A collection backup includes your pairs and photos. It excludes your wishlist and preferences. A CSV export contains a list without photos.
+
+## How do I contact support?
+Open Settings and tap Contact us, or email ycw012@naver.com. Tell us what you were trying to do and what happened. There’s no need to send photos or backup files.
