@@ -156,9 +156,9 @@
   {
     "route": "sneakerneeds/privacy/",
     "source": "SneakerNeeds iOS bundled policy",
-    "sourceFile": "content/sources/sneakerneeds/2026-11-28/privacy.txt",
-    "sourceSHA256": "3778bdc496734dbcb5122deeb46038413c5082b2bd372bb21764b4c3d02362fc",
-    "bodySHA256": "f82f7ac570e7ea70155be89ab14708c4138c0869586c81e641644fdfc8d0f537"
+    "sourceFile": "content/sources/sneakerneeds/2026-12-31/privacy.txt",
+    "sourceSHA256": "68048fdaf86f6301c080ac5e237c08e2865afec1995db1f5e4245a78729c1731",
+    "bodySHA256": "ec87eac715671c8ac5ce86555fe76b49990d86446ab400fcbe444fb0ad92f7fc"
   },
   {
     "route": "jongissok/support/",
