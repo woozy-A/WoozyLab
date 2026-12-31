@@ -15,3 +15,9 @@
 - 앱의 개정 방침과 웹 본문은 `content/sources/sailcoach/2026-12-26/`에 보관했다. 웹에서만 필요한 사이트 방문 안내는 유지했다.
 - 풍각 나침반의 진북 보정과 중지 조건은 DepartureLocationViewModel.swift, 보정 기준은 BriefingView.swift에 따른다. 사용자가 요청한 예보 조회와 나침반 보정용 위치를 구분했다.
 - SailingSessionStore.swift의 원본 보관, 개별 항해 식별 후 삭제, 전체 삭제 동작을 ReplayView.swift의 버튼 이름과 함께 안내했다. 손상으로 식별할 수 없는 부분은 개별 삭제 뒤에 남을 수 있다.
+
+## 2026-12-31 입문 과정과 Apple Watch
+
+- 앱의 2026-12-27 시행 방침 원문과 웹용 본문은 `content/sources/sailcoach/2026-12-27/`에 보관했다. 앱의 안내 문단을 유지하고 GitHub Pages 방문 안내는 웹에서만 제공한다.
+- SailCoach 1.0 (3)의 DinghyCourseView, WatchRecordingView, WatchVoyageTransfer, WatchVoyageImporter와 워치의 Info.plist를 기준으로 학습, 위치 권한, 저장과 재전송을 안내한다. 학습에 워치는 필요하지 않다.
+- 워치의 전송 대기 사본과 중복 수신을 막는 식별자는 구분한다. WatchConnectivity로 연결된 iPhone에 보낸다. 워치 화면의 계측값은 시뮬레이터 예시다.

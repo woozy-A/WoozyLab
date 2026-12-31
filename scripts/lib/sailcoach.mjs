@@ -2,7 +2,7 @@ import { escapeHTML as e, appRoute } from './layout.mjs';
 
 export function sailCoachProduct(app, url) {
   const [home, ...shots] = app.screenshots;
-  const preview = (shot, first = false) => `<a class="sc-device" href="${url(shot.path)}" aria-label="${e(shot.alt)} 크게 보기"><img alt="${e(shot.alt)}" src="${url(shot.path)}" width="1320" height="2868" ${first ? 'fetchpriority="high"' : 'loading="lazy"'}></a>`;
+  const preview = (shot, first = false) => `<a class="sc-device${shot.path.endsWith('/watch.png') ? ' sc-watch' : ''}" href="${url(shot.path)}" aria-label="${e(shot.alt)} 크게 보기"><img alt="${e(shot.alt)}" src="${url(shot.path)}" ${shot.path.endsWith('/watch.png') ? 'width="416" height="496"' : 'width="1206" height="2622"'} ${first ? 'fetchpriority="high"' : 'loading="lazy"'}></a>`;
   const title = e(app.tagline).replace(/, (.+)$/, ', <span>$1</span>');
   const support = url(appRoute(app,'support','ko'));
   const privacy = url(appRoute(app,'privacy','ko'));
@@ -42,17 +42,18 @@ export function sailCoachProduct(app, url) {
   </section>
   <section class="sc-tour" id="screens" aria-labelledby="sc-title">
     <p id="sailcoach" class="eyebrow">SAILCOACH　/　미리보기</p>
-    <h2 id="sc-title">첫 조작부터 항해 복기까지</h2>
+    <h2 id="sc-title">그림 교재부터 항해 복기까지</h2>
     <fieldset class="sc-switch">
       <legend>보고 싶은 연습 화면 선택</legend>
       ${screens}
     </fieldset>
-    <p class="sc-note">화면을 누르면 크게 볼 수 있어요. 예보와 항해 기록은 예시입니다.</p>
+    <p class="sc-note">화면을 누르면 크게 볼 수 있어요. 예보와 항해 기록, 워치의 수치는 예시입니다.</p>
   </section>
   <section class="sc-guide" id="support" aria-label="사용 안내">
     <h2>물에 나가기 전에</h2>
     <div>
-      <p>iOS 17 또는 iPadOS 17 이상에서 사용할 수 있어요. 회원 가입이나 위치 권한 없이도 교재를 읽고 조작을 연습할 수 있습니다.</p>
+      <p>한국어로 제공됩니다. iOS 17 또는 iPadOS 17 이상에서 회원 가입이나 위치 권한 없이 교재와 예시 항로를 볼 수 있어요.</p>
+      <p>워치 기록 기능은 watchOS 10 이상에서 사용할 수 있어요. 워치 없이도 iPhone에서 항해를 기록할 수 있습니다.</p>
       <p>풍각 나침반은 예보 풍향을 사용해요. 현장의 바람과 다를 수 있으니 실제 항해에서는 강사의 안내와 현장 상황을 먼저 확인하세요.</p>
       <div class="action-links"><a href="${support}">고객지원 ↗</a><a id="privacy" href="${privacy}">개인정보 처리방침 ↗</a><a href="mailto:${e(app.supportEmail)}">이메일 문의 ↗</a></div>
     </div>

@@ -3,9 +3,9 @@
   "slug": "sailcoach",
   "name": "SailCoach",
   "status": "출시 준비",
-  "platform": "iPhone · iPad",
-  "tagline": "바람을 읽고, 배를 돌려요.",
-  "summary": "딩기요트의 방향을 바꾸고 돛을 맞추는 법을 연습해 보세요. 출항 전에는 예보를 확인하고, 돌아와서는 내가 지나온 경로를 다시 볼 수 있어요.",
+  "platform": "iPhone · iPad · Apple Watch",
+  "tagline": "그림으로 보고, 틸러를 움직여요.",
+  "summary": "딩기요트의 방향을 바꾸고 돛을 맞추는 법을 일곱 단계로 연습해 보세요. 강습 뒤에는 헷갈린 동작만 골라 다시 보고, 손목에서 기록한 항해를 iPhone 지도로 따라갈 수 있어요.",
   "appStoreURL": null,
   "supportEmail": "ycw012@naver.com",
   "marketingURL": "https://woozy-a.github.io/WoozyLab/sailcoach/",
@@ -16,13 +16,22 @@
       "name": "위치",
       "purpose": "현재 위치의 예보를 확인하거나 항해 경로를 기록할 때 위치 권한을 요청합니다. 위치 권한이 있으면 풍각 나침반을 연습하는 동안 진북 보정에도 위치를 사용합니다.",
       "required": false
+    },
+    {
+      "name": "Apple Watch 위치",
+      "purpose": "Apple Watch에서 항해 기록을 시작하면 이동 경로와 거리를 기록하기 위해 위치를 사용합니다.",
+      "required": false
     }
   ],
   "privacyFacts": [
-    "SailCoach는 회원 가입 없이 사용할 수 있습니다. 학습 진도와 항해 기록은 이 기기에 저장하며, 광고를 위해 사용자를 추적하지 않습니다.",
+    "SailCoach는 회원 가입 없이 사용할 수 있습니다. 학습 진도와 항해 기록은 사용자의 기기에 저장하며, 광고를 위해 사용자를 추적하지 않습니다.",
     "현재 위치 예보를 요청하면 기기에서 위치를 한 번 확인합니다. 현재 위치나 최근 위치의 좌표를 Apple의 WeatherKit에 보내 풍향과 풍속을 받습니다.",
     "풍각 나침반은 화면 위쪽이 가리키는 방향과 예보 풍향을 비교합니다. 위치 권한이 있으면 기기에서 진북을 보정하는 데 위치를 사용합니다. 보정용 위치는 예보 서비스에 보내거나 항적에 저장하지 않습니다. 연습을 일시정지하거나 화면을 닫으면 보정도 멈춥니다. 나침반을 여는 것만으로 항해 기록이 시작되지는 않습니다.",
     "‘항해 기록 시작’을 누르면 경로를 기록합니다. 기록을 끝낼 때까지 화면을 잠그거나 다른 앱으로 이동해도 위치를 계속 받을 수 있습니다.",
+    "워치에서 기록을 시작하면 손목을 내린 동안에도 위치와 이동 정보를 받습니다. 이전에 워치에서 지점을 표시한 항해에는 표시 시각과 당시 확인된 좌표도 포함됩니다. 건강 데이터와 심박수는 사용하지 않습니다.",
+    "항해 중 임시 기록과 전송 대기 중인 항해는 워치에 보관합니다. 중단된 임시 기록은 워치에서 저장하거나 폐기할 수 있습니다.",
+    "저장한 항해는 Apple의 WatchConnectivity로 연결된 iPhone에 전송합니다. iPhone이 저장을 확인하면 워치에 보관한 전송용 사본을 지웁니다. 확인 전에는 워치에 사본이 남아 다시 전송될 수 있습니다.",
+    "삭제한 항해가 재전송으로 다시 나타나는 일을 막기 위해 iPhone에 수신한 항해의 무작위 식별자만 별도로 남깁니다. 여기에는 위치와 시각이 없으며 iPhone 앱을 삭제하면 함께 지워집니다.",
     "SailCoach는 학습 진도나 항해 기록을 운영자의 서버에 전송하지 않습니다. 앱에 광고나 제3자 행동 분석 도구를 사용하지 않습니다.",
     "기기의 백업 설정에 따라 앱 데이터가 백업에 포함될 수 있습니다. 기기에서 기록을 지워도 이전 백업에 보관된 사본은 별도로 관리해야 합니다.",
     "학습 진도와 저장한 항해는 직접 지우거나 앱을 삭제할 때까지 기기에 보관합니다. 단순히 홈 화면에서 아이콘을 제거하거나 앱을 정리하면 데이터가 남을 수 있습니다.",
@@ -32,24 +41,24 @@
   ],
   "features": [
     {
+      "title": "그림 교재",
+      "description": "틸러를 왼쪽으로 밀면 배는 어느 쪽으로 돌까요? 먼저 예상한 다음 그림 속 손잡이를 움직여 보세요."
+    },
+    {
       "title": "직접 조작",
       "description": "틸러로 배를 돌리고, 시트를 당기거나 풀어 돛을 맞춰 보세요. 위에서 본 모습과 3D 화면을 오갈 수 있어요."
     },
     {
-      "title": "태킹",
-      "description": "배의 앞쪽이 바람을 정면으로 지나면 바람을 받는 쪽이 어떻게 바뀔까요? 세 장면을 보고 답을 골라 보세요."
-    },
-    {
-      "title": "코스 읽기",
-      "description": "8자 코스와 삼각 코스를 번갈아 보며 어느 쪽으로 마크를 돌아야 하는지 익혀 보세요."
-    },
-    {
-      "title": "출항 전",
-      "description": "예보를 보고 구명조끼 착용, 강사 브리핑, 휴대폰 방수 처리를 확인하세요."
+      "title": "태킹과 자이빙",
+      "description": "몸을 언제 옮기고 시트는 어떻게 바꿔 잡을까요? 그림을 한 장면씩 넘기며 강습에서 배운 순서를 짚어 보세요."
     },
     {
       "title": "풍각 나침반",
       "description": "화면 위쪽을 배의 앞쪽으로 생각하고 기기를 돌려 보세요. 예보 바람이 어느 쪽에서 몇 도로 들어오는지 알 수 있어요."
+    },
+    {
+      "title": "워치 기록",
+      "description": "Apple Watch에서 기록을 시작하고 시간과 거리, 속도를 확인하세요. 항해를 마치고 저장하면 연결된 iPhone으로 기록을 보냅니다."
     },
     {
       "title": "항해 복기",
@@ -59,7 +68,11 @@
   "screenshots": [
     {
       "path": "assets/screenshots/sailcoach/learning.png",
-      "alt": "목표 풍각 60도와 시범 따라 하기, 태킹 연습이 있는 학습 홈"
+      "alt": "일곱 단계 입문 과정과 오늘 배운 것 찾기가 있는 학습 홈"
+    },
+    {
+      "path": "assets/screenshots/sailcoach/helm.png",
+      "alt": "틸러를 왼쪽으로 밀었을 때의 예상 회전 방향"
     },
     {
       "path": "assets/screenshots/sailcoach/practice.png",
@@ -67,19 +80,15 @@
     },
     {
       "path": "assets/screenshots/sailcoach/exit.png",
-      "alt": "태킹 시범의 마지막 장면에서 바람을 받는 쪽이 바뀌는 그림"
-    },
-    {
-      "path": "assets/screenshots/sailcoach/course.png",
-      "alt": "마크 두 개를 지나는 8자 코스와 삼각 코스 교재"
-    },
-    {
-      "path": "assets/screenshots/sailcoach/brief.png",
-      "alt": "모의 예보와 구명조끼, 강사 브리핑, 휴대폰 방수 확인 항목"
+      "alt": "태킹 중 손을 바꿔 잡는 장면을 보여 주는 그림 교재"
     },
     {
       "path": "assets/screenshots/sailcoach/compass.png",
-      "alt": "모의 예보 바람이 왼쪽에서 불 때 풍각 60도를 표시한 나침반"
+      "alt": "오른쪽에서 부는 예보 바람과 풍각 90도를 표시한 나침반"
+    },
+    {
+      "path": "assets/screenshots/sailcoach/watch.png",
+      "alt": "Apple Watch에서 항해 시간과 거리, 속도를 확인하는 기록 화면"
     },
     {
       "path": "assets/screenshots/sailcoach/map.png",
@@ -88,15 +97,15 @@
   ],
   "accentColor": "#0A6B65",
   "icon": "assets/sailcoach-icon.png",
-  "privacyPolicyUpdatedAt": "2026-12-26",
-  "updatedAt": "2026-12-26",
+  "privacyPolicyUpdatedAt": "2026-12-27",
+  "updatedAt": "2026-12-31",
   "sourceFiles": [
     "content/documents.json",
     "content/document-provenance.json",
     "content/SAILCOACH_SOURCES.md",
-    "content/sources/sailcoach/2026-12-26/PrivacyPolicy.json",
-    "content/sources/sailcoach/2026-12-26/support.txt",
-    "content/sources/sailcoach/2026-12-26/privacy.txt"
+    "content/sources/sailcoach/2026-12-27/PrivacyPolicy.json",
+    "content/sources/sailcoach/2026-12-27/support.txt",
+    "content/sources/sailcoach/2026-12-27/privacy.txt"
   ],
   "todos": [
     "앱 출시 후 App Store 공개 URL을 확인해 추가한다.",
