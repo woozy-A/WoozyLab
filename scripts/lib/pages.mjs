@@ -41,6 +41,10 @@ export function homePage(site, apps, route, locale) {
   return `<header class="page-heading home-heading"><p class="eyebrow">INDEPENDENT APPS &amp; EXPERIMENTS</p><h1>${copy.title}</h1><p class="intro">${e(copy.intro)}</p></header>
   <section id="apps" class="catalog-section" aria-labelledby="apps-title"><div class="section-heading section-heading-row"><h2 id="apps-title">Apps</h2><p>${english ? 'Tools for work. Stories for life.' : '일상을 돕는 도구, 일상 밖의 발견.'}</p></div><div class="app-grid">${cards.join('')}</div></section>
   ${researchCard(site.research, route, locale)}
+  <aside id="activity" class="web-labs-section section-heading-row" aria-label="${english ? 'Activity' : '활동 기록'}">
+    <p><time datetime="${e(site.activity.date)}">${e(site.activity[locale].when)}</time></p>
+    <p>${e(site.activity[locale].note)}</p>
+  </aside>
   <section id="contact" class="contact-section" aria-labelledby="contact-title"><div><p class="eyebrow">LET’S TALK</p><h2 id="contact-title">${english ? 'A question or an idea?' : '궁금한 점이나 아이디어가 있나요?'}</h2><p>${english ? 'For app-specific help, please use the Support page.' : '앱 사용 문의는 Support에서 해당 앱을 선택해 주세요.'}</p></div><a href="mailto:${e(site.contactEmail)}">${e(site.contactEmail)} ↗</a></section>`;
 }
 
