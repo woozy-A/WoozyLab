@@ -235,3 +235,19 @@ test('Peeki links both language hubs to its Korean app, support and privacy page
     }
   }
 });
+
+test('Jongissok pairs its attachment tools with screenshots and explains optional photo access', async()=>{
+  const app = apps.find(a=>a.slug==='jongissok');
+  const product = await read('jongissok/index.html');
+  assert.equal(app.screenshots.length,app.features.length+1);
+  for (const shot of app.screenshots) {
+    assert.ok(product.includes('src="../'+shot.path+'"'));
+    assert.ok(product.includes('alt="'+escapeHTML(shot.alt)+'"'));
+  }
+  assert.ok(app.permissions.some(p=>p.name==='사진 추가' && !p.required));
+  const support = documents['jongissok/support/'].body;
+  const privacy = documents['jongissok/privacy/'].body;
+  for (const label of ['사진 합치기','용량 줄이기','사진 → PDF','형식 변환','파일에 저장']) assert.ok(support.includes(label));
+  assert.ok(privacy.includes('사진 추가 권한'));
+  assert.ok(privacy.includes('답변 완료 후 30일 이내에 메일함과 휴지통에서 삭제'));
+});

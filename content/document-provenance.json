@@ -162,17 +162,31 @@
   },
   {
     "route": "jongissok/support/",
-    "source": "Jongissok iOS implementation and owner-confirmed support email retention, 2026-12-15. See content/JONGISSOK_SOURCES.md.",
-    "sourceFile": "content/sources/jongissok/2026-12-15/support.txt",
-    "sourceSHA256": "1db790f552cf65eab19942fe518fe22d9d6708f4b4ccb816df5a5fea978e5dcc",
-    "bodySHA256": "7e5069da40237974ed42c0c3724a55b9e283bc53fdabfe5965382c6fcd87d93a"
+    "source": "Jongissok 1.1, owner-requested site update and verified app behavior. See content/JONGISSOK_SOURCES.md.",
+    "sourceFile": "content/sources/jongissok/2027-01-02/support.txt",
+    "sourceSHA256": "7ca591ee2a681058539aaea28d9883a4542cbef1060f5d6c8454cdb602fe38f7",
+    "bodySHA256": "5cf6c2a0d38618556967619e1db5f18f0703a62e025acbf24bd10104f04a5e66",
+    "importedAt": "2027-01-02",
+    "previous": {
+      "source": "Jongissok iOS implementation and owner-confirmed support email retention, 2026-12-15. See content/JONGISSOK_SOURCES.md.",
+      "sourceFile": "content/sources/jongissok/2026-12-15/support.txt",
+      "sourceSHA256": "1db790f552cf65eab19942fe518fe22d9d6708f4b4ccb816df5a5fea978e5dcc",
+      "bodySHA256": "7e5069da40237974ed42c0c3724a55b9e283bc53fdabfe5965382c6fcd87d93a"
+    }
   },
   {
     "route": "jongissok/privacy/",
-    "source": "Jongissok iOS implementation and owner-confirmed support email retention, 2026-12-15. See content/JONGISSOK_SOURCES.md.",
-    "sourceFile": "content/sources/jongissok/2026-12-15/privacy.txt",
-    "sourceSHA256": "e350a5f51e1728b6e35ce990021984f415680dd06d888f26462c14af0ec79f79",
-    "bodySHA256": "bffdfa727e27a7ac1d585f0f9e34332a6f7ae905e0fbe5f0b7ac3b4e342e513c"
+    "source": "Jongissok 1.1, owner-requested site update and verified app behavior. See content/JONGISSOK_SOURCES.md.",
+    "sourceFile": "content/sources/jongissok/2027-01-02/privacy.txt",
+    "sourceSHA256": "c7c352be38298a58528b038a4e1936d7a264974464926be951783fcfb64e3404",
+    "bodySHA256": "79eeff4da2878dcf2993fb47979f23d5c728f8b387e51b195a435ed73f76b5de",
+    "importedAt": "2027-01-02",
+    "previous": {
+      "source": "Jongissok iOS implementation and owner-confirmed support email retention, 2026-12-15. See content/JONGISSOK_SOURCES.md.",
+      "sourceFile": "content/sources/jongissok/2026-12-15/privacy.txt",
+      "sourceSHA256": "e350a5f51e1728b6e35ce990021984f415680dd06d888f26462c14af0ec79f79",
+      "bodySHA256": "bffdfa727e27a7ac1d585f0f9e34332a6f7ae905e0fbe5f0b7ac3b4e342e513c"
+    }
   },
   {
     "route": "ditdash/support/",

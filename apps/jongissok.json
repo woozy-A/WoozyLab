@@ -4,8 +4,8 @@
   "name": "종이쏙",
   "status": "출시 준비",
   "platform": "iPhone · iPad",
-  "tagline": "종이 한 장을 검색되는 PDF로",
-  "summary": "문서를 찍고 모서리를 확인한 뒤 PDF로 저장하세요. 한글과 영어를 기기에서 인식해 필요한 문장을 찾고 복사할 수 있어요.",
+  "tagline": "서류 스캔부터 첨부까지",
+  "summary": "정산서는 검색 가능한 PDF로, 영수증 네 장은 JPG 한 장으로 준비하세요. 사진과 PDF 용량도 제출 한도에 맞춰 줄일 수 있어요. 로그인이나 광고 없이 무료로 이용하세요.",
   "appStoreURL": null,
   "supportEmail": "ycw012@naver.com",
   "marketingURL": "https://woozy-a.github.io/WoozyLab/jongissok/",
@@ -16,44 +16,63 @@
       "name": "카메라",
       "purpose": "종이 문서를 촬영하고 스캔 이미지로 저장하기 위해 카메라를 사용합니다.",
       "required": false
+    },
+    {
+      "name": "사진 추가",
+      "purpose": "스캔한 페이지나 합치기·압축·형식 변환을 마친 이미지를 사진 앱에 저장합니다.",
+      "required": false
     }
   ],
   "privacyFacts": [
-    "종이쏙은 문서 경계 검출, 이미지 보정, 글자 인식과 본문 검색을 기기에서 처리합니다. 스캔 문서와 인식한 글자를 WoozyLab 서버로 전송하지 않습니다.",
+    "종이쏙은 문서 경계 검출, 이미지 보정, 글자 인식과 본문 검색을 기기에서 처리합니다. 사진 합치기, 사진을 PDF로 만들기, 사진·PDF 용량 줄이기와 이미지 형식 변환도 기기에서 처리합니다. 문서와 사진, 인식한 글자를 WoozyLab 서버로 전송하지 않습니다.",
     "회원가입이나 로그인이 필요하지 않습니다. 앱에는 광고, 광고 추적 또는 사용 분석 도구가 없습니다.",
+    "스캔한 페이지나 사진 합치기·용량 줄이기·형식 변환 결과를 사진 앱에 저장할 때만 사진 추가 권한을 요청합니다. 사진을 선택하거나 파일 앱에 저장하는 데는 이 권한이 필요하지 않습니다.",
     "문서는 사용자가 삭제할 때까지 앱에 보관합니다.",
+    "사진 앱과 파일 앱에 저장한 사본은 종이쏙에서 문서를 삭제해도 남습니다.",
     "문의 메일은 답변 완료 후 30일 이내에 메일함과 휴지통에서 삭제합니다."
   ],
   "features": [
     {
-      "title": "여러 장을 한 번에",
-      "description": "연달아 촬영하거나 사진과 PDF를 가져오세요. 페이지 순서를 바꾸고 여러 문서를 하나로 합칠 수 있어요."
+      "title": "정산서와 증빙을 PDF 하나로",
+      "description": "여러 장을 연달아 찍고 모서리와 순서를 맞추세요. 한글과 영어를 인식해 문서 본문을 검색하고 복사할 수 있어요."
     },
     {
-      "title": "모서리부터 밝기까지",
-      "description": "추천 영역을 확인하고 모서리와 밝기를 조절하세요. 촬영 미리보기에서 전체 영역을 다시 불러올 수도 있어요."
+      "title": "첨부 칸이 하나라면",
+      "description": "사진을 최대 15장까지 격자나 한 줄로 합쳐요. 한 쪽씩 넘겨 보려면 사진을 고른 순서대로 PDF에 담으세요."
     },
     {
-      "title": "본문까지 검색",
-      "description": "제목이 기억나지 않아도 본문의 단어로 문서를 찾으세요. PDF를 저장할 때 글자 검색과 선택을 포함할지 고를 수 있어요."
+      "title": "파일 크기와 형식까지",
+      "description": "사진은 장당 또는 전체 합계로, PDF는 파일당 한도를 정하세요. 사진을 JPG와 PNG로 바꾸거나 지원 기기에서 HEIC로 변환할 수 있어요."
     }
   ],
   "screenshots": [
     {
-      "path": "assets/screenshots/jongissok/library.png",
-      "alt": "종이쏙의 다크 모드 문서 목록과 사진·파일 가져오기, 문서 촬영 버튼"
+      "path": "assets/screenshots/jongissok/library-1.1.png",
+      "alt": "종이쏙 1.1 홈의 사진·PDF 도구 네 가지와 문서함, 문서 촬영 버튼"
+    },
+    {
+      "path": "assets/screenshots/jongissok/review-1.1.png",
+      "alt": "정산서와 영수증을 찍은 5쪽 미리보기와 모서리 조정, PDF 저장 버튼"
+    },
+    {
+      "path": "assets/screenshots/jongissok/merge-1.1.png",
+      "alt": "영수증 네 장을 2열 2행으로 배치한 사진 합치기 미리보기"
+    },
+    {
+      "path": "assets/screenshots/jongissok/size-1.1.png",
+      "alt": "영수증 사진 네 장의 합계를 500 KB 이하로 줄인 결과와 사진·파일 저장 버튼"
     }
   ],
   "accentColor": "#006D64",
   "icon": "assets/jongissok-icon.png",
-  "privacyPolicyUpdatedAt": "2026-12-15",
-  "updatedAt": "2026-12-15",
+  "privacyPolicyUpdatedAt": "2027-01-02",
+  "updatedAt": "2027-01-02",
   "sourceFiles": [
     "content/documents.json",
     "content/document-provenance.json",
     "content/JONGISSOK_SOURCES.md",
-    "content/sources/jongissok/2026-12-15/support.txt",
-    "content/sources/jongissok/2026-12-15/privacy.txt"
+    "content/sources/jongissok/2027-01-02/support.txt",
+    "content/sources/jongissok/2027-01-02/privacy.txt"
   ],
   "todos": [
     "앱 출시 후 App Store 공개 URL을 확인해 추가한다.",

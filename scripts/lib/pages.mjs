@@ -65,11 +65,17 @@ export function productPage(app, route, locale) {
   const shoeCaptions = english
     ? ['See the storage location under each photo.', 'Tap Move when you put a pair somewhere new.']
     : ['컬렉션에서 사진과 위치를 함께 확인해요.', '보관 장소가 바뀌면 위치만 수정해요.'];
-  const shotSize = app.slug === 'sneakerneeds' && !english ? 'width="1320" height="2868"' : 'width="1260" height="2736"';
+  const jongissok = app.slug === 'jongissok' && !english;
+  const shotSize = jongissok ? 'width="660" height="1434"' : app.slug === 'sneakerneeds' && !english ? 'width="1320" height="2868"' : 'width="1260" height="2736"';
   const visual = shots.length ? `<figure class="product-preview"><img src="${url(shots[0].path)}" ${shotSize} alt="${e(shots[0].alt)}"><figcaption>${english ? 'Preview with a sample collection' : '출시 준비 중인 앱 화면'}</figcaption></figure>` : `<div class="product-symbol"><img src="${url(app.icon)}" width="240" height="240" alt="${e(app.name)} ${english ? 'app icon' : '앱 아이콘'}"></div>`;
-  const featureHeading = app.slug === 'sneakerneeds' ? (english ? 'From a photo to your shelf.' : '등록하고, 모으고, 다시 찾기.') : app.slug === 'beyondthebricks'
+  const featureHeading = jongissok ? '종이쏙 1.1로 경비 서류 준비하기' : app.slug === 'sneakerneeds' ? (english ? 'From a photo to your shelf.' : '등록하고, 모으고, 다시 찾기.') : app.slug === 'beyondthebricks'
     ? (english ? 'An adventure that starts from your finished set.' : '완성한 세트에서 시작하는 탐험.')
     : english ? 'Made for your everyday workflow.' : app.slug === 'orannamu' ? '오래된 나무를 만나는 세 가지 방법.' : '필요한 순간에, 필요한 만큼.';
+  const featureBody = (feature, index) => {
+    const shot = shots[index + 1];
+    if (!jongissok || !shot) return `<p>${e(feature.description)}</p>`;
+    return `<figure class="product-preview"><a href="${url(shot.path)}" aria-label="${e(shot.alt)} 크게 보기"><img loading="lazy" ${shotSize} src="${url(shot.path)}" alt="${e(shot.alt)}"></a><figcaption>${e(feature.description)}</figcaption></figure>`;
+  };
   const teamDescription = app.teamProject?.description?.[locale];
   const independenceNotice = app.independentFanNotice?.[locale];
   const productSections = [
@@ -79,7 +85,7 @@ export function productPage(app, route, locale) {
     independenceNotice ? `<section class="features-section" aria-labelledby="independent-fan-title"><div class="section-heading"><h2 id="independent-fan-title">${english ? 'Independent fan-made app' : '독립 팬 제작 앱'}</h2></div><p>${e(independenceNotice)}</p></section>` : ''
   ].filter(Boolean);
   return `<section class="product-hero" aria-labelledby="product-title"><div><div class="product-identity"><img src="${url(app.icon)}" width="64" height="64" alt=""><span>${e(app.name)}<small>${e(app.platform)}${copy.status ? ' · ' + e(copy.status) : ''}</small></span></div><h1 id="product-title">${e(copy.tagline ?? app.name)}</h1><p class="intro">${e(copy.summary)}</p><div class="action-links">${app.appStoreURL ? `<a class="button primary" href="${e(app.appStoreURL)}">App Store ↗</a>` : ''}<a class="button ${app.appStoreURL ? 'secondary' : 'primary'}" href="${url(appRoute(app,'support',locale))}">${english ? 'Support' : '사용·지원 안내'}</a><a class="text-link" href="${url(appRoute(app,'privacy',locale))}">${english ? 'Privacy Policy' : '개인정보 처리방침'} ↗</a></div></div>${visual}</section>
-  <section class="features-section" id="${e(app.slug)}" aria-labelledby="features-title"><div class="section-heading"><p class="eyebrow">INSIDE ${e(app.nameEN ?? app.name).toUpperCase()}</p><h2 id="features-title">${e(featureHeading)}</h2></div><div class="feature-grid">${copy.features.map((f,i)=>`<article class="feature"><span class="feature-number">0${i+1}</span><h3>${e(f.title)}</h3><p>${e(f.description)}</p></article>`).join('')}</div></section>${productSections.length ? `\n  ${productSections.join('\n  ')}${shots.length > 1 ? '\n  ' : '\n\n  '}` : '\n\n  '}<section class="product-help" id="support"><h2>${english ? 'Help when you need it.' : '사용 중 궁금한 점이 있다면.'}</h2><div class="action-links"><a href="${url(appRoute(app,'support',locale))}">${e(app.name)} ${english ? 'Support' : '고객지원'} ↗</a><a id="privacy" href="${url(appRoute(app,'privacy',locale))}">${english ? 'Privacy Policy' : '개인정보 처리방침'} ↗</a><a href="mailto:${e(app.supportEmail)}">Contact ↗</a></div></section>`;
+  <section class="features-section" id="${e(app.slug)}" aria-labelledby="features-title"><div class="section-heading"><p class="eyebrow">INSIDE ${e(app.nameEN ?? app.name).toUpperCase()}</p><h2 id="features-title">${e(featureHeading)}</h2></div><div class="feature-grid">${copy.features.map((f,i)=>`<article class="feature"><span class="feature-number">0${i+1}</span><h3>${e(f.title)}</h3>${featureBody(f, i)}</article>`).join('')}</div></section>${productSections.length ? `\n  ${productSections.join('\n  ')}${shots.length > 1 ? '\n  ' : '\n\n  '}` : '\n\n  '}<section class="product-help" id="support"><h2>${english ? 'Help when you need it.' : '사용 중 궁금한 점이 있다면.'}</h2><div class="action-links"><a href="${url(appRoute(app,'support',locale))}">${e(app.name)} ${english ? 'Support' : '고객지원'} ↗</a><a id="privacy" href="${url(appRoute(app,'privacy',locale))}">${english ? 'Privacy Policy' : '개인정보 처리방침'} ↗</a><a href="mailto:${e(app.supportEmail)}">Contact ↗</a></div></section>`;
 }
 
 export function documentPage(app, doc, role, locale) {

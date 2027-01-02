@@ -1,3 +1,11 @@
+# 2027-01-02 종이쏙 1.1 소개와 문서
+
+- [종이쏙](jongissok/)에 홈, 연속 촬영, 영수증 합치기, 합계 용량 줄이기 화면을 반영했다. [고객지원](jongissok/support/)에서 촬영·편집과 파일 제출 방법을 찾을 수 있다.
+- [개인정보처리방침](jongissok/privacy/)은 사진 추가 권한, 문서함과 도구의 임시 파일, 외부 사본과 메타데이터를 구분한다. 최초 시행일과 답변 완료 후 30일 이내 메일함·휴지통 삭제 기준은 유지했다. [근거와 보존 원문](content/JONGISSOK_SOURCES.md)을 참고한다.
+- 사이트 검사 107개 통과. 390px와 1320px에서 세 페이지와 한영 허브 여섯 곳을 확인했다. 허브에는 종이쏙 요약만 바뀌었다. 앱은 출시 준비 상태다.
+
+---
+
 # 2026-12-31 Peeki 외부 테스트 준비
 
 - [Peeki 소개](peeki/), [고객지원](https://woozy-a.github.io/WoozyLab/peeki/support/), [개인정보 처리방침](https://woozy-a.github.io/WoozyLab/peeki/privacy/)을 한국어로 추가했다. 한영 허브에서 모두 연결한다. 상태는 출시 준비이며 App Store 링크는 비워 두었다.
